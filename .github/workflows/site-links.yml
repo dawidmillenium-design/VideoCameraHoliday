@@ -1,0 +1,33 @@
+name: Internal link checks
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install lxml==6.1.1
+      - name: Compare sitemap and crawl navigation
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if [[ -n "$BASE" && ! "$BASE" =~ ^0+$ ]]; then
+            git show "$BASE:sitemap.xml" > "$RUNNER_TEMP/previous.xml"
+            export PREVIOUS_SITEMAP="$RUNNER_TEMP/previous.xml"
+          fi
+          python scripts/check_site_links.py
