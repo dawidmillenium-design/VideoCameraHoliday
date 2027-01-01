@@ -1,13 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="utf-8"/>
+<head><base href="/VideoCameraHoliday/"/><meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="Contact Holiday Video Camera. Reach out with questions, suggestions, or partnership inquiries." name="description"/>
 <title>Contact | Holiday Video Camera</title>
-
 <link href="/VideoCameraHoliday/assets/design-b.css" rel="stylesheet"/>
 <link href="https://dawidmillenium-design.github.io/VideoCameraHoliday/contact.html" rel="canonical"/>
-
 <!-- ===== CONTACT PAGE ENHANCEMENTS ===== -->
 <style>
     /* ---- Contact Container ---- */
@@ -291,7 +289,6 @@
     }
 </style>
 <!-- ===== CONTACT PAGE ENHANCEMENTS END ===== -->
-
 <!-- ===== BREADCRUMB SCHEMA ===== -->
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -311,11 +308,14 @@
     }
   ]
 }</script>
-</head>
+<!-- === DESIGN-B-HEAD-START === --><link href="/VideoCameraHoliday/assets/design-b.css" rel="stylesheet"/><!-- === DESIGN-B-HEAD-END === --></head>
 <body>
 
-<!-- === DESIGN-B-HEADER-START === -->
-<header class="site-header">
+
+
+
+
+<!-- === DESIGN-B-HEADER-START === --><header class="site-header">
 <div class="site-header-inner">
 <a class="site-brand" href="/VideoCameraHoliday/"><span aria-hidden="true">📹</span><span>Holiday Video Camera</span></a>
 <nav aria-label="Primary quick links" class="header-nav">
@@ -484,25 +484,19 @@
 <a href="/VideoCameraHoliday/th-TH/" hreflang="th-TH" lang="th">ไทย</a>
 <a href="/VideoCameraHoliday/zh-CN/" hreflang="zh-CN" lang="zh-CN">中文</a>
 </nav>
-</aside>
-<!-- === DESIGN-B-HEADER-END === -->
-
-<nav class="breadcrumbs" aria-label="Breadcrumb">
-    <ol>
-        <li><a href="/VideoCameraHoliday/">Home</a></li>
-        <li aria-current="page">Contact</li>
-    </ol>
+</aside><!-- === DESIGN-B-HEADER-END === --><nav aria-label="Breadcrumb" class="breadcrumbs">
+<ol>
+<li><a href="/VideoCameraHoliday/">Home</a></li>
+<li aria-current="page">Contact</li>
+</ol>
 </nav>
-
 <div class="contact-container">
-
 <!-- Hero -->
 <section class="contact-hero">
 <h1>Get in Touch</h1>
 <p class="subtitle">Whether you have a question about a camera, want to suggest a review, or are interested in working together, this is the place. We read every message.</p>
 <span class="response-note"><span class="dot"></span> Typical response time: 1–2 business days</span>
 </section>
-
 <!-- Summary Box -->
 <div class="summary-box">
 <h2>📬 How We Can Help</h2>
@@ -513,34 +507,28 @@
 <li><strong>Corrections:</strong> Spotted an error? Let us know and we'll fix it fast.</li>
 </ul>
 </div>
-
 <!-- Contact Methods Grid -->
 <h2 class="section-title">📮 How to Reach Us</h2>
 <div class="contact-grid">
-
 <a class="contact-card" href="mailto:hello@holidayvideocamera.com">
 <span class="icon">📧</span>
 <h3>Email</h3>
 <p class="detail">For general questions, feedback, and partnership inquiries.</p>
 <span class="link-text">hello@holidayvideocamera.com →</span>
 </a>
-
 <a class="contact-card" href="/VideoCameraHoliday/#hvcNewsletterForm">
 <span class="icon">📬</span>
 <h3>Newsletter</h3>
 <p class="detail">Get weekly camera deals and field notes straight to your inbox.</p>
 <span class="link-text">Subscribe now →</span>
 </a>
-
 <div>
 <span class="icon">💬</span>
 <h3>Social Media</h3>
 <p class="detail">Follow us for daily travel footage, behind-the-scenes, and quick tips.</p>
 <span class="link-text">YouTube · Instagram · Twitter →</span>
 </div>
-
 </div>
-
 <!-- Inquiry Types -->
 <h2 class="section-title">📋 What Are You Writing About?</h2>
 <div class="inquiry-grid">
@@ -565,7 +553,6 @@
 <span class="response-time">Within 24h</span>
 </div>
 </div>
-
 <!-- Quick Links -->
 <div class="faq-quick">
 <h3>⚡ You Might Find a Faster Answer Here</h3>
@@ -578,25 +565,32 @@
 <li><a href="/VideoCameraHoliday/privacy.html">Privacy Policy</a></li>
 </ul>
 </div>
-
 <!-- CTA Box -->
 <div class="cta-box">
 <h2>💌 Business or Press Inquiry?</h2>
 <p>For commercial partnerships, media requests, or review samples, please email us directly with "Partnership" or "Press" in the subject line so we can route your message correctly.</p>
 <a class="btn" href="mailto:hello@holidayvideocamera.com?subject=Partnership%20Inquiry">Email Us Directly</a>
 </div>
-
 <p style="text-align:center; color:#666; font-size:0.85rem; padding-bottom:40px;">We aim to respond to all messages within a few days. Thanks for reaching out!</p>
-
 </div><!-- /.contact-container -->
 
-<!-- === DESIGN-B-FOOTER-START === -->
-<footer class="site-footer">
+
+
+
+
+<!-- === DESIGN-B-FOOTER-START === --><footer class="site-footer">
 <div class="footer-inner">
 <div class="footer-top">
 <div class="footer-brand">
 <h3><span aria-hidden="true">📹</span> Holiday Video Camera</h3>
 <p>Real travel camera testing — no lab charts. Get weekly reviews, deals, and field notes from the road.</p>
+<!--
+                    Newsletter form has NO backend wired up. The shared JS below
+                    intercepts submit and displays a thank-you. If you connect a
+                    real ESP (Buttondown, ConvertKit, Formspree), replace
+                    action="/VideoCameraHoliday/" with the ESP endpoint and delete
+                    the submit interceptor in the shared JS block below.
+                -->
 <form aria-label="Newsletter signup" class="footer-newsletter" id="hvcNewsletterForm">
 <label class="visually-hidden" for="footerEmail">Email address</label>
 <input id="footerEmail" name="email" placeholder="your@email.com" required="" type="email"/>
@@ -674,7 +668,6 @@
 </div>
 </div>
 </footer>
-
 <div aria-label="Cookie consent" aria-live="polite" class="cookie-banner" id="cookieBanner" role="dialog">
 <div class="cookie-banner-inner">
 <p>We use cookies and third-party embeds (YouTube) to improve your experience. Read our <a href="/VideoCameraHoliday/privacy.html">Privacy Policy</a>.</p>
@@ -684,10 +677,15 @@
 </div>
 </div>
 </div>
-
 <script>
 (function(){
     'use strict';
+
+    /* ------------------------------------------------------------------
+       Guard: if the page already contains a Design B header, the injector
+       should never have run this. But if it did, bail out to avoid
+       duplicate-ID chaos.
+       ------------------------------------------------------------------ */
     if (window.__hvcDesignBLoaded) return;
     window.__hvcDesignBLoaded = true;
 
@@ -701,6 +699,7 @@
     var tabButtons  = tabsBox ? tabsBox.querySelectorAll('button[data-tab]') : [];
     if (!drawer || !backdrop || !openBtn) return;
 
+    /* -------------------- Drawer open/close -------------------- */
     function openDrawer(){
         drawer.classList.add('is-open');
         backdrop.classList.add('is-open');
@@ -717,10 +716,14 @@
         if (openBtn && typeof openBtn.focus === 'function') openBtn.focus();
     }
     window.closeDrawer = closeDrawer;
+
     openBtn.addEventListener('click', openDrawer);
     if (closeBtn) closeBtn.addEventListener('click', closeDrawer);
     backdrop.addEventListener('click', closeDrawer);
 
+    /* -------------------- Search button -------------------- */
+    /* Search button just opens the drawer and focuses the input.
+       It does NOT force-switch tabs — search shouldn't imply "reviews only". */
     if (searchBtn) {
         searchBtn.addEventListener('click', function(){
             openDrawer();
@@ -731,6 +734,7 @@
         });
     }
 
+    /* -------------------- Escape + focus trap -------------------- */
     document.addEventListener('keydown', function(e){
         if (e.key === 'Escape' && drawer.classList.contains('is-open')) {
             closeDrawer();
@@ -752,6 +756,7 @@
         }
     });
 
+    /* -------------------- Tabs -------------------- */
     tabButtons.forEach(function(btn){
         btn.addEventListener('click', function(){
             var target = btn.getAttribute('data-tab');
@@ -766,6 +771,7 @@
         });
     });
 
+    /* -------------------- Drawer search filter -------------------- */
     var searchInput = document.getElementById('drawerSearchInput');
     if (searchInput) {
         searchInput.addEventListener('input', function(){
@@ -793,10 +799,25 @@
                     }
                     h.style.display = anyVisible ? '' : 'none';
                 });
+                if (count > bestCount) { bestCount = count; bestPanel = p; }
             });
+            if (bestPanel) {
+                var tabName = bestPanel.getAttribute('data-panel');
+                tabButtons.forEach(function(b){
+                    var on = b.getAttribute('data-tab') === tabName;
+                    b.classList.toggle('is-active', on);
+                    b.setAttribute('aria-selected', on ? 'true' : 'false');
+                });
+                panels.forEach(function(p){
+                    p.classList.toggle('is-active', p === bestPanel);
+                });
+            }
         });
     }
 
+    /* -------------------- Newsletter (no-backend interceptor) --------------------
+       NOTE: This gives a friendly message but does NOT send the email anywhere.
+       Wire it to a real ESP before relying on it. */
     var nlForm = document.getElementById('hvcNewsletterForm');
     if (nlForm) {
         nlForm.addEventListener('submit', function(e){
@@ -814,6 +835,7 @@
         });
     }
 
+    /* -------------------- Cookie consent -------------------- */
     var STORAGE_KEY = 'hvc-cookie-consent';
     var banner = document.getElementById('cookieBanner');
     if (banner) {
@@ -824,6 +846,7 @@
         function setConsent(v){
             try { localStorage.setItem(STORAGE_KEY, v); } catch(e){}
             banner.classList.remove('is-visible');
+            /* Dispatch event so future embed-gating code can hook in */
             try { document.dispatchEvent(new CustomEvent('hvc:consent', { detail: v })); } catch(e){}
         }
         var acceptBtn = document.getElementById('cookieAccept');
@@ -832,7 +855,5 @@
         if (rejectBtn) rejectBtn.addEventListener('click', function(){ setConsent('rejected'); });
     }
 })();
-</script>
-<!-- === DESIGN-B-FOOTER-END === -->
-</body>
+</script><!-- === DESIGN-B-FOOTER-END === --></body>
 </html>
