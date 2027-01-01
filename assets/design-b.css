@@ -1415,3 +1415,12 @@ main dd {
     background-clip: text;
     -webkit-text-fill-color: transparent;
 }
+
+/* Scoped editorial source and related link blocks (content-quality review). */
+.editorial-source-note{margin:1rem auto;padding:1rem 1.2rem;max-width:72ch;border:1px solid #9aa6b3;border-inline-start:4px solid #2563a9;border-radius:.5rem;background:#f2f6fa;color:#152435;text-align:start;font-size:1rem;line-height:1.55;}
+.editorial-source-note p{margin:.25rem 0;color:inherit;}
+.editorial-source-note a{color:#12477b;text-decoration:underline;text-underline-offset:.15em;}
+.editorial-source-note a:focus-visible,.related-resources a:focus-visible{outline:3px solid #2563a9;outline-offset:3px;}
+.related-resources{margin:2rem 0;padding:1rem 1.25rem;border:1px solid currentColor;border-radius:.5rem;}
+.related-resources ul{padding-inline-start:1.25rem;}
+.related-resources li{margin:.4rem 0;}
