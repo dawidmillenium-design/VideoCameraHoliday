@@ -41,6 +41,7 @@ def tracked_files() -> list[Path]:
     return [
         Path(line) for line in out.splitlines()
         if line and Path(line).suffix.lower() in EXTENSIONS
+        and "node_modules" not in Path(line).parts
     ]
 
 

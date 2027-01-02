@@ -25,8 +25,11 @@
   ]
 }
 </script>
+<link rel="stylesheet" href="/VideoCameraHoliday/assets/accessibility.css">
 </head>
 <body>
+<a class="vch-skip-link" href="#vch-main-content">ข้ามไปยังเนื้อหาหลัก</a>
+
 
 <!-- === DESIGN-B-HEADER-START === --><header class="site-header">
 <div class="site-header-inner">
@@ -206,7 +209,7 @@
 </nav>
 
 <section class="article-hero" lang="th">
-    <h1>ตั้งค่า Export วิดีโอสำหรับ YouTube และ Instagram ฉบับสมบูรณ์ (คู่มือสำหรับครีเอเตอร์ไทย)</h1>
+    <h1 id="vch-main-content" tabindex="-1">ตั้งค่า Export วิดีโอสำหรับ YouTube และ Instagram ฉบับสมบูรณ์ (คู่มือสำหรับครีเอเตอร์ไทย)</h1>
 <aside class="editorial-source-note"><p><strong>หมายเหตุด้านการจัดทำเนื้อหา:</strong> ประสบการณ์ส่วนบุคคล การทดสอบ และตัวอย่างราคาในหน้านี้ยังไม่ได้รับการตรวจสอบอย่างอิสระหากไม่มีบันทึกต้นฉบับหรือแหล่งข้อมูลประกอบ โปรดอ่านเป็นตัวอย่างเชิงบรรณาธิการจนกว่าจะมีหลักฐานที่ตรวจสอบได้</p><p><a href="https://dawidmillenium-design.github.io/VideoCameraHoliday/about/#editorial-methodology">แนวทางการจัดทำเนื้อหา</a></p></aside>
 <figure class="vch-svg-hero" style="display:block;width:100%;max-width:880px;margin:1rem auto 1.4rem;padding:0;text-align:center;box-sizing:border-box"><img src="/VideoCameraHoliday/assets/hero-svg/travel-guide.svg" width="1200" height="480" loading="eager" decoding="async" alt="ภาพประกอบเชิงบรรณาธิการ: คู่มือถ่ายทำระหว่างเดินทาง; ไม่ใช่ภาพถ่ายผลิตภัณฑ์หรือสถานที่จริง." style="display:block;width:100%;height:auto;aspect-ratio:5/2;border-radius:14px"><figcaption style="font:normal .875rem/1.5 system-ui,sans-serif;margin:.4rem 0 0;color:inherit">ภาพประกอบเชิงบรรณาธิการ — ไม่ใช่ภาพถ่ายผลิตภัณฑ์หรือสถานที่จริง.</figcaption></figure>
 
@@ -215,7 +218,7 @@
 
 <main>
 <p>สวัสดีครับ/ค่ะ เพื่อนนักสร้างคอนเทนต์ชาวไทยทุกท่าน หากคุณเคยถ่ายวิดีโอสวย ๆ จากเชียงใหม่ ไปจนถึงหาดป่าตอง แล้วเจอปัญหาว่า "ทำไมอัปโหลด YouTube แล้วภาพไม่คมเหมือนในคอม" หรือ "ทำไมลง Instagram Reels แล้วสีเพี้ยน ภาพแตก" บทความนี้จะตอบทุกคำถามแบบละเอียดทีละขั้นตอนครับ</p>
-<p>ผมทำงานถ่ายทำและตัดต่อวิดีโอท่องเที่ยวในประเทศไทยมากว่า 8 ปี ผ่านกล้องตั้งแต่ Canon EOS R50, Sony A7 IV, DJI Osmo Pocket 3 ไปจนถึง iPhone 15 Pro Max และผ่านการ Export ไฟล์ส่งทั้ง YouTube และ Instagram นับพันคลิป บทความนี้จึงรวบรวมประสบการณ์จริงที่ผ่านการทดสอบหน้างานมาแล้ว ไม่ใช่แค่ทฤษฎีจากตำรา</p>
+<p><span class="vch-historical-claim"><strong>ข้อความที่ยังไม่ได้ตรวจสอบจากร่างเดิม (ไม่ใช่ประสบการณ์ตรงหรือผลวัดที่ยืนยันแล้ว):</strong> <q>ผมทำงานถ่ายทำและตัดต่อวิดีโอท่องเที่ยวในประเทศไทยมากว่า 8 ปี ผ่านกล้องตั้งแต่ Canon EOS R50, Sony A7 IV, DJI Osmo Pocket 3 ไปจนถึง iPhone 15 Pro Max และผ่านการ Export ไฟล์ส่งทั้ง YouTube และ Instagram นับพันคลิป บทความนี้จึงรวบรวมประสบการณ์จริงที่ผ่านการทดสอบหน้างานมาแล้ว ไม่ใช่แค่ทฤษฎีจากตำรา</q> อย่าใช้เป็นผลทดสอบ โปรดตรวจสอบสเปกและเงื่อนไขการทดสอบก่อนใช้งาน</span></p>
 <h2>สิ่งที่ต้องเตรียมก่อนเริ่ม (Prerequisites)</h2>
 <ul>
 <li><strong>คอมพิวเตอร์หรือโน้ตบุ๊ก</strong> ที่มีสเปกพอสมควร แนะนำ RAM 16GB ขึ้นไป และมี SSD สำหรับ Cache โดยเฉพาะ</li>
@@ -372,7 +375,7 @@
     YouTube ต้องการ -14 LUFS ส่วน Instagram ประมาณ -14 ถึง -16 LUFS ถ้าเสียงดังเกินจะถูกปรับลง และถ้าเบาเกินจะถูกปรับขึ้น ทำให้ Dynamics เพี้ยน
   </li>
 </ol>
-<h2>เทคนิคเพิ่มเติมจากประสบการณ์จริงในประเทศไทย</h2>
+<h2><span class="vch-historical-claim"><strong>ข้อความที่ยังไม่ได้ตรวจสอบจากร่างเดิม (ไม่ใช่ประสบการณ์ตรงหรือผลวัดที่ยืนยันแล้ว):</strong> <q>เทคนิคเพิ่มเติมจากประสบการณ์จริงในประเทศไทย</q> อย่าใช้เป็นผลทดสอบ โปรดตรวจสอบสเปกและเงื่อนไขการทดสอบก่อนใช้งาน</span></h2>
 <p>จากการถ่ายทำที่ตลาดน้ำอัมพวา แสงช่วงเย็นจะอบอุ่นและมี Contrast สูง ทำให้เวลา Export ต้องเพิ่ม Bitrate อีก 10-20% เพื่อไม่ให้เงา (Shadow) เกิด Noise หลัง YouTube บีบอัด</p>
 <p>คลิปที่ถ่ายที่เกาะพีพี กลางแดดจัด สีฟ้าของทะเลจะ Banding ง่ายมาก แนะนำให้เพิ่ม Bitrate และใช้ 10-bit Color Space ถ้ากล้องรองรับ</p>
 <p>สำหรับคลิปในกรุงเทพฯ ที่มีป้ายไฟ LED และ Neon เยอะ การ Export ด้วย Bitrate ต่ำจะทำให้เกิด Moiré และ Color Banding ชัดเจน แนะนำ 4K 60 Mbps ขึ้นไป</p>
