@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-Generate sitemap.xml for VideoCameraHoliday.
-Scans all HTML files, excludes templates/junk, adds lastmod + priority.
-Adds hreflang alternates for translated article versions.
+Refresh dates on the reviewed VideoCameraHoliday sitemap by default.
+Use --full-rebuild only to produce a separately reviewed full folder-scan proposal.
+The legacy scanner may differ from the reviewed URL and hreflang inventory.
 """
 
 import os
@@ -257,4 +257,16 @@ def generate_sitemap():
 
 
 if __name__ == "__main__":
-    generate_sitemap()
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--full-rebuild", action="store_true", help="Explicitly rebuild coverage; review the resulting diff before publication.")
+    args = parser.parse_args()
+    if args.full_rebuild:
+        generate_sitemap()
+    else:
+        # The push workflow invokes this with no flags. Never delete reviewed URLs
+        # or manufacture alternate links during an ordinary content deployment.
+        import sys
+        from refresh_sitemap_dates import main as refresh_dates
+        sys.argv = [sys.argv[0]]
+        refresh_dates()

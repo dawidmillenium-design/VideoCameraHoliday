@@ -66,7 +66,10 @@ def normalize(url: str) -> str:
     elif path.endswith("/index.html"):
         path = path[: -len("index.html")]
 
-    return path.rstrip("/").lower()
+    normalized = path.rstrip("/").lower()
+    if not normalized and parsed.path.rstrip("/") in (SITE_PATH.rstrip("/"), SITE_PATH.rstrip("/") + "/index.html", "/index.html") and (not parsed.netloc or parsed.hostname == "dawidmillenium-design.github.io"):
+        return "index.html"  # canonical project root and its index alias
+    return normalized
 
 
 def file_exists(repo_relative: str) -> bool:

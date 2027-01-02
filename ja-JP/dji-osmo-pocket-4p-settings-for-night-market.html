@@ -25,8 +25,11 @@
   ]
 }
 </script>
+<link rel="stylesheet" href="/VideoCameraHoliday/assets/accessibility.css">
 </head>
 <body>
+<a class="vch-skip-link" href="#vch-main-content">メインコンテンツへ移動</a>
+
 
 <!-- === DESIGN-B-HEADER-START === --><header class="site-header">
 <div class="site-header-inner">
@@ -206,7 +209,7 @@
 </nav>
 
 <section class="article-hero" lang="ja">
-    <h1>DJI Osmo Pocket 4P（仮称）で夜の屋台をプロ級に撮る！ 完全設定ガイド</h1>
+    <h1 id="vch-main-content" tabindex="-1">DJI Osmo Pocket 4P（仮称）で夜の屋台をプロ級に撮る！ 完全設定ガイド</h1>
 <aside class="editorial-source-note"><p><strong>編集方針と情報源：</strong> このページに記載された個人的な体験、テスト、価格例は、元の記録や出典が示されていない場合、独立して確認された情報ではありません。検証可能な資料やテスト記録があるまでは編集上の参考例としてご覧ください。</p><p><a href="https://dawidmillenium-design.github.io/VideoCameraHoliday/about/#editorial-methodology">編集方針</a></p></aside>
 <figure class="vch-svg-hero" style="display:block;width:100%;max-width:880px;margin:1rem auto 1.4rem;padding:0;text-align:center;box-sizing:border-box"><img src="/VideoCameraHoliday/assets/hero-svg/low-light.svg" width="1200" height="480" loading="eager" decoding="async" alt="編集用イラスト: 夜景撮影; 製品や実際の場所の写真ではありません." style="display:block;width:100%;height:auto;aspect-ratio:5/2;border-radius:14px"><figcaption style="font:normal .875rem/1.5 system-ui,sans-serif;margin:.4rem 0 0;color:inherit">編集用イラスト — 製品や実際の場所の写真ではありません.</figcaption></figure>
 
@@ -216,7 +219,7 @@
 <main>
 <p>こんにちは！ 東京を拠点に活動する旅行映像クリエイターです。これまでに、大阪の道頓堀、福岡の屋台、京都の祇園祭の夜店など、日本全国の「夜の屋台」を撮影してきました。今回は、そんな経験を活かし、DJI Osmo Pocketシリーズ（最新モデルを「4P」と仮定）を使って、**夜の屋台を映画のように美しく撮影するための設定**を徹底解説します。</p>
 <p>夜の屋台は、暖色系の照明、湯気、人混みの活気など、魅力的な被写体の宝庫です。しかし、その反面、**「暗すぎてノイズが出る」「白飛びする」「ピントが合わない」**といったトラブルも発生しやすい、撮影の難所でもあります。</p>
-<p>このガイドでは、実際に私が日本各地の屋台で試行錯誤して見つけた、<strong>最高の画質を引き出すための具体的な数値設定</strong>と、<strong>現場で役立つテクニック</strong>を、ステップバイステップでお伝えします。</p>
+<p><span class="vch-historical-claim"><strong>旧原稿に含まれていた未確認の記述（実地での体験・測定結果として確認されていません）：</strong> <q>このガイドでは、実際に私が日本各地の屋台で試行錯誤して見つけた、<strong>最高の画質を引き出すための具体的な数値設定</strong>と、<strong>現場で役立つテクニック</strong>を、ステップバイステップでお伝えします。</q> 実測結果として扱わず、現行の仕様や試験条件を確認してください。</span></p>
 <p>この記事を読めば、あなたのOsmo Pocket 4P（仮）が、まるでハイエンドカメラのように進化すること間違いなしです。それでは、一緒に夜の屋台撮影のプロになりましょう！</p>
 <h2>この記事で必要なもの（事前準備）</h2>
 <p>撮影を始める前に、以下のものを準備しておくとスムーズです。</p>
@@ -239,7 +242,7 @@
 <li><strong>4K / 30fps:</strong> 画質を最優先するならこちら。暗所でのノイズを少しでも抑えたい場合に有効です（60fpsより1フレームあたりの露光時間が長いため）。</li>
 <li><strong>4K / 60fps:</strong> 湯気や人の動きを滑らかに撮りたいならこちら。後でスローモーションにしたい場面がある場合も安心です。</li>
 </ul>
-<p><em>私の経験:</em> 私はいつも4K/60fpsで撮影しています。屋台の活気を伝えるには、動きの滑らかさが重要だと感じるからです。ファイルサイズは大きくなりますが、その分表現の幅が広がります。</p>
+<p><span class="vch-historical-claim"><strong>旧原稿に含まれていた未確認の記述（実地での体験・測定結果として確認されていません）：</strong> <q><em>私の経験:</em> 私はいつも4K/60fpsで撮影しています。屋台の活気を伝えるには、動きの滑らかさが重要だと感じるからです。ファイルサイズは大きくなりますが、その分表現の幅が広がります。</q> 実測結果として扱わず、現行の仕様や試験条件を確認してください。</span></p>
 <p><strong>1-2. ビデオの画質設定</strong><br/>
         メニューから「ビデオ」→「画質」と進み、以下のように設定します。</p>
 <ul>
@@ -277,7 +280,7 @@
 <li>これにより、カメラが自動でISOを調整しつつも、画質が著しく劣化するISO 3200以上には上がらないように制限できます。</li>
 </ul>
 <p><strong>シャッタースピードについて:</strong> 通常のビデオ撮影では、フレームレートの2倍のシャッタースピードが基本です（例：30fpsなら1/60秒）。しかし、夜の屋台では光が足りず、1/60秒だと暗くなりすぎることがあります。その場合は、シャッタースピードを1/30秒などに落とすのではなく、<strong>ISO上限をISO 3200まで引き上げる</strong>か、<strong>F値（絞り）を開放にする</strong>ことを検討しましょう。Osmo Pocketは固定絞りなので、実質ISOで調整することになります。</p>
-<p><em>私の経験:</em> 福岡の中洲の屋台は、路地裏で非常に暗い場所があります。そんな時はISO上限を3200に設定し、最新のノイズリダクション機能に頼ります。編集時にノイズを軽減することも可能なので、まずは「明るく撮る」ことを優先しましょう。</p>
+<p><span class="vch-historical-claim"><strong>旧原稿に含まれていた未確認の記述（実地での体験・測定結果として確認されていません）：</strong> <q><em>私の経験:</em> 福岡の中洲の屋台は、路地裏で非常に暗い場所があります。そんな時はISO上限を3200に設定し、最新のノイズリダクション機能に頼ります。編集時にノイズを軽減することも可能なので、まずは「明るく撮る」ことを優先しましょう。</q> 実測結果として扱わず、現行の仕様や試験条件を確認してください。</span></p>
 </li>
 <li>
 <h3>ステップ4： 完璧なピント合わせ！ フォーカスモードの選択</h3>
@@ -322,7 +325,7 @@
 </li>
 </ol>
 <h2>よくある失敗とトラブルシューティング</h2>
-<p>ここでは、私が実際に経験した失敗と、その解決策を紹介します。</p>
+<p><span class="vch-historical-claim"><strong>旧原稿に含まれていた未確認の記述（実地での体験・測定結果として確認されていません）：</strong> <q>ここでは、私が実際に経験した失敗と、その解決策を紹介します。</q> 実測結果として扱わず、現行の仕様や試験条件を確認してください。</span></p>
 <h3>失敗1： 全体的に暗く、ノイズが多い映像になった</h3>
 <ul>
 <li><strong>原因:</strong> ISO感度が低すぎる、またはシャッタースピードが速すぎる。</li>

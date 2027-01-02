@@ -107,6 +107,15 @@ def check(root, previous=None):
           f'{len(errors)} errors')
     for message in sorted(errors)[:30]:
         print('ERROR', message)
+    if root.resolve() == ROOT.resolve() and PREFIX == '/VideoCameraHoliday/':
+        from check_accessibility import sitemap_paths, validate
+        accessibility_errors = []
+        for path in sitemap_paths():
+            accessibility_errors.extend(f'{path.relative_to(ROOT)}: {e}' for e in validate(path.read_text(encoding='utf-8')))
+        print(f'Keyboard bypass and ID guard: {len(accessibility_errors)} findings')
+        for message in accessibility_errors[:30]:
+            print('ERROR', message)
+        return bool(errors or accessibility_errors)
     return bool(errors)
 
 

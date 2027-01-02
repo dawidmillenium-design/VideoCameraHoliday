@@ -1,0 +1,45 @@
+/* Keyboard bypass for all published pages, including language versions.
+   Native fragment navigation works without JavaScript. */
+.vch-skip-link {
+  position: fixed !important;
+  top: .5rem !important;
+  left: .5rem !important;
+  z-index: 2147483647 !important;
+  box-sizing: border-box;
+  max-width: calc(100vw - 1rem);
+  padding: .75rem 1rem;
+  background: #fff !important;
+  color: #12243d !important;
+  border: 3px solid #12243d;
+  border-radius: .4rem;
+  font-weight: 700;
+  line-height: 1.35;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-decoration: underline !important;
+  transform: translateY(calc(-100% - 1rem)) !important;
+}
+.vch-skip-link:focus, .vch-skip-link:focus-visible {
+  transform: none !important;
+  outline: 3px solid #fff !important;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px #12243d;
+}
+#vch-main-content {
+  scroll-margin-block-start: 7rem;
+}
+:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible,
+#vch-main-content:focus-visible {
+  outline: 3px solid #1263a5;
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+}
+
+/* Clearly distinguish historical, unverified claims from current guidance. */
+.vch-historical-claim {
+  display: block;
+  border-inline-start: 3px solid currentColor;
+  padding-inline-start: .75rem;
+}
