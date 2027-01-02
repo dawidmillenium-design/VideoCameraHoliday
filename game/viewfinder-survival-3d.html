@@ -22,6 +22,7 @@
   ]
 }</script><meta name="description" content="Explore Matcha Maya’s Viewfinder Survival 3D, a camera-themed interactive travel game with destinations, camera choices and filming challenges.">
 <link rel="stylesheet" href="/VideoCameraHoliday/assets/accessibility.css">
+<link rel="stylesheet" href="/VideoCameraHoliday/assets/viewfinder-survival.css">
 </head>
 <body>
 <a class="vch-skip-link" href="#vch-main-content">Skip to main content</a>
@@ -195,342 +196,85 @@
 <a href="/VideoCameraHoliday/th-TH/" hreflang="th-TH" lang="th">ไทย</a>
 <a href="/VideoCameraHoliday/zh-CN/" hreflang="zh-CN" lang="zh-CN">中文</a>
 </nav>
-</aside><!-- === DESIGN-B-HEADER-END === --><div id="game-wrapper">
+</aside><!-- === DESIGN-B-HEADER-END === --><main id="game-wrapper">
+<h1 id="vch-main-content" tabindex="-1">🍵 Matcha Maya's Viewfinder Survival</h1>
+<p class="game-disclosure">A fictional browser filming simulator with an illustrated 2D viewfinder. The camera and destination values are invented game-balancing settings, not measurements, product rankings, or real-world camera advice.</p>
 <!-- Main Menu -->
-<div class="screen" id="menu-screen">
-<h1 id="vch-main-content" tabindex="-1">🍵 Matcha Maya's Viewfinder Survival </h1>
-<p style="text-align: center; max-width: 500px; margin-bottom: 30px; color: #ccc;">
-            Experience the ultimate travel filming challenge. Manage battery, heat, and stability across 10 global destinations.
-        </p>
-<button class="btn" onclick="showScreen('setup-screen')">Start New Shoot</button>
-</div>
+<section class="screen" id="menu-screen" aria-labelledby="menu-heading">
+<h2 id="menu-heading" tabindex="-1">Ready for a new shoot?</h2>
+<p>Manage simulated battery, heat and stability across 10 global destinations. Keep the shot steady to reach 100% progress before the battery runs out or the camera overheats.</p>
+<button class="btn" id="new-shoot-btn" type="button">Start New Shoot</button>
+<noscript><p>This game requires JavaScript to run.</p></noscript>
+</section>
 <!-- Setup Screen -->
-<div class="screen hidden" id="setup-screen">
-<h2 style="color: var(--gold); margin-bottom: 20px;">📍 Choose Destination</h2>
-<div class="setup-grid" id="destinations-grid"></div>
-<h2 style="color: var(--gold); margin: 20px 0;">📷 Choose Camera</h2>
-<div class="setup-grid" id="cameras-grid"></div>
-<button class="btn" disabled="" id="start-btn" onclick="startGame()" style="margin-top: 20px;">Start Recording</button>
-<button class="btn" onclick="showScreen('menu-screen')" style="background: #444;">Back</button>
+<section class="screen" id="setup-screen" aria-labelledby="setup-heading" hidden>
+<h2 id="setup-heading" tabindex="-1">Choose your shoot</h2>
+<fieldset><legend>📍 Choose Destination</legend><div class="setup-grid" id="destinations-grid"></div></fieldset>
+<fieldset><legend>📷 Choose Camera</legend><p class="game-note">These values are simulated game stats only.</p><div class="setup-grid" id="cameras-grid"></div></fieldset>
+<label class="toggle-mode"><input type="checkbox" id="toggle-mode"> <span>Toggle controls instead of holding them (press once to start and again to stop)</span></label>
+<div class="game-actions">
+<button class="btn" disabled id="start-btn" type="button">Start Recording</button>
+<button class="btn btn-secondary" id="back-btn" type="button">Back</button>
 </div>
+</section>
 <!-- Game Screen -->
-<div class="screen hidden" id="game-screen" style="padding: 0; justify-content: flex-start;">
-<div class="glass-panel" id="hud" style="border-radius: 0 0 15px 15px; border-top: none;">
+<section class="screen" id="game-screen" aria-labelledby="game-heading" hidden>
+<h2 id="game-heading" tabindex="-1">Your shoot</h2>
+<div class="glass-panel" id="hud" aria-label="Simulated shoot statistics">
 <div class="stat-bar">
-<span class="stat-label">🔋 Battery</span>
-<div class="bar-container"><div class="bar-fill" id="battery-fill" style="width: 100%"></div></div>
-</div>
-<div class="stat-bar">
-<span class="stat-label">🔥 Heat</span>
-<div class="bar-container"><div class="bar-fill" id="heat-fill" style="width: 0%"></div></div>
+<span class="stat-label" id="battery-label">Battery</span>
+<div class="bar-container" id="battery-bar" role="progressbar" aria-labelledby="battery-label" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><div class="bar-fill" id="battery-fill" style="width: 100%"></div></div>
+<span class="stat-value" id="battery-value" aria-hidden="true">100%</span>
 </div>
 <div class="stat-bar">
-<span class="stat-label">📉 Stability</span>
-<div class="bar-container"><div class="bar-fill" id="stability-fill" style="width: 100%"></div></div>
+<span class="stat-label" id="heat-label">Heat</span>
+<div class="bar-container" id="heat-bar" role="progressbar" aria-labelledby="heat-label" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="bar-fill" id="heat-fill" style="width: 0%"></div></div>
+<span class="stat-value" id="heat-value" aria-hidden="true">0%</span>
 </div>
 <div class="stat-bar">
-<span class="stat-label">🎯 Progress</span>
-<div class="bar-container"><div class="bar-fill" id="progress-fill" style="width: 0%"></div></div>
+<span class="stat-label" id="stability-label">Stability</span>
+<div class="bar-container" id="stability-bar" role="progressbar" aria-labelledby="stability-label" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><div class="bar-fill" id="stability-fill" style="width: 100%"></div></div>
+<span class="stat-value" id="stability-value" aria-hidden="true">100%</span>
+</div>
+<div class="stat-bar">
+<span class="stat-label" id="progress-label">Progress</span>
+<div class="bar-container" id="progress-bar" role="progressbar" aria-labelledby="progress-label" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="bar-fill" id="progress-fill" style="width: 0%"></div></div>
+<span class="stat-value" id="progress-value" aria-hidden="true">0%</span>
 </div>
 </div>
-<div id="viewfinder-container">
+<div id="viewfinder-container" aria-hidden="true">
 <canvas id="game-canvas"></canvas>
-<!-- Advanced Effect Overlays -->
 <div class="effect-overlay" id="heat-overlay"></div>
-<div class="effect-overlay" id="glitch-overlay" style="background: linear-gradient(45deg, rgba(255,0,0,0.1), rgba(0,255,0,0.1), rgba(0,0,255,0.1));"></div>
-<div id="rec-indicator"><div id="rec-dot"></div> REC</div>
-<div id="location-overlay" style="position: absolute; bottom: 15px; right: 15px; background: rgba(0,0,0,0.7); padding: 8px 15px; border-radius: 20px; font-size: 0.9rem; backdrop-filter: blur(5px); border: 1px solid rgba(255,255,255,0.2);"></div>
+<div class="effect-overlay" id="glitch-overlay"></div>
+<div id="rec-indicator" hidden><span id="rec-dot"></span> REC</div>
+<div id="location-overlay"></div>
 </div>
-<div id="controls">
-<button id="stabilize-btn" onmousedown="startStabilize()" onmouseup="stopStabilize()" ontouchend="stopStabilize()" ontouchstart="startStabilize()">HOLD TO<br/>STABILIZE</button>
-<div id="record-btn" onmousedown="startRecord()" onmouseup="stopRecord()" ontouchend="stopRecord()" ontouchstart="startRecord()"></div>
+<p id="game-instructions" class="game-note">Hold Record or Stabilize with a pointer, or focus a button and hold Space/Enter. With focus in the game, hold R to record and S to stabilize, even together. Release to stop. Pause whenever you need a break.</p>
+<div id="controls" class="game-actions">
+<button id="stabilize-btn" class="control" type="button" aria-pressed="false" aria-keyshortcuts="S" aria-describedby="game-instructions"><span aria-hidden="true">◈</span> Stabilize</button>
+<button id="record-btn" class="control" type="button" aria-pressed="false" aria-keyshortcuts="R" aria-describedby="game-instructions"><span aria-hidden="true">●</span> Record</button>
+<button class="btn btn-secondary" id="pause-btn" type="button" aria-keyshortcuts="Escape">Pause</button>
 </div>
-</div>
+<p id="game-status" role="status" aria-live="polite" aria-atomic="true">Ready to record.</p>
+<p id="game-alerts" class="game-note" role="status" aria-live="polite" aria-atomic="true"></p>
+<p id="game-milestones" class="game-note" role="status" aria-live="polite" aria-atomic="true"></p>
+<button class="btn btn-secondary" id="restart-btn" type="button">End shoot and return to setup</button>
+</section>
 <!-- Result Screen -->
-<div class="screen hidden" id="result-screen">
-<h2 id="result-title" style="font-size: 2rem; margin-bottom: 20px;">Shoot Complete!</h2>
-<div class="glass-panel" style="padding: 25px; max-width: 500px; width: 100%; margin-bottom: 20px;">
-<h3 style="color: var(--matcha); margin-bottom: 15px;">📊 Footage Stats</h3>
-<div id="result-details" style="color: #ccc; line-height: 1.8;"></div>
+<section class="screen" id="result-screen" aria-labelledby="result-title" hidden>
+<h2 id="result-title" tabindex="-1">Shoot Complete!</h2>
+<div class="glass-panel result-panel">
+<h3>📊 Simulated Footage Stats</h3>
+<div id="result-details"></div>
 </div>
-<div class="glass-panel" style="padding: 25px; max-width: 500px; width: 100%; border-left: 4px solid var(--gold);">
-<h3 style="color: var(--gold); margin-bottom: 10px;">🍵 Matcha Maya's Pro Tip</h3>
-<p id="tip-text" style="color: #ccc; font-style: italic;"></p>
+<div class="glass-panel result-panel result-tip">
+<h3>🍵 Matcha Maya's Game Tip</h3>
+<p id="tip-text"></p>
 </div>
-<button class="btn" onclick="showScreen('setup-screen')" style="margin-top: 20px;">Shoot Another Location</button>
-</div>
-</div>
-<script>
-// --- GAME DATA ---
-const DESTINATIONS = [
-    { id: 'bangkok', name: 'Bangkok Night Market', env: 'Hot & Crowded', heatMod: 1.5, coldMod: 1.0, wind: 0.2, color: '#ff6b6b', particle: 'neon' },
-    { id: 'santorini', name: 'Santorini Cliff Sunset', env: 'Windy & Bright', heatMod: 1.0, coldMod: 1.0, wind: 0.8, color: '#4ecdc4', particle: 'wind' },
-    { id: 'alps', name: 'Swiss Alps Ski Slope', env: 'Freezing & Bright', heatMod: 0.5, coldMod: 2.5, wind: 0.5, color: '#f7f7f7', particle: 'snow' },
-    { id: 'maldives', name: 'Maldives Reef', env: 'Underwater', heatMod: 0.0, coldMod: 1.2, wind: 0.0, color: '#00b4d8', particle: 'bubble' },
-    { id: 'tokyo', name: 'Tokyo Shibuya Crossing', env: 'Fast & Low Light', heatMod: 1.2, coldMod: 1.0, wind: 0.1, color: '#ff006e', particle: 'neon' },
-    { id: 'patagonia', name: 'Patagonia Winds', env: 'Extreme Wind & Cold', heatMod: 0.8, coldMod: 2.0, wind: 1.0, color: '#90be6d', particle: 'wind' },
-    { id: 'reykjavik', name: 'Reykjavik Aurora', env: 'Freezing & Dark', heatMod: 0.2, coldMod: 2.2, wind: 0.3, color: '#4361ee', particle: 'snow' },
-    { id: 'bali', name: 'Bali Rice Terraces', env: 'Humid & Sunny', heatMod: 1.8, coldMod: 1.0, wind: 0.2, color: '#2a9d8f', particle: 'leaf' },
-    { id: 'dubai', name: 'Dubai Desert Safari', env: 'Extreme Heat & Sand', heatMod: 2.5, coldMod: 1.0, wind: 0.4, color: '#e9c46a', particle: 'sand' },
-    { id: 'newyork', name: 'NYC Street Night', env: 'Urban & Fast', heatMod: 1.0, coldMod: 1.2, wind: 0.3, color: '#8338ec', particle: 'neon' }
-];
-
-const CAMERAS = [
-    { id: 'pocket3', name: 'DJI Osmo Pocket 3', battery: 100, heatRes: 0.8, stability: 0.9, tip: "Mechanical gimbal ignores wind, but small body heats up in desert sun." },
-    { id: 'gopro13', name: 'GoPro Hero 13', battery: 120, heatRes: 1.2, stability: 0.85, tip: "Thermal king. Handles 4K in heat better than any action cam." },
-    { id: 'sonyzv1', name: 'Sony ZV-1 II', battery: 90, heatRes: 0.6, stability: 0.4, tip: "Amazing low light, but no gimbal means you MUST stabilize heavily in wind." },
-    { id: 'insta360x4', name: 'Insta360 X4', battery: 100, heatRes: 0.9, stability: 0.95, tip: "360 reframing saves shaky footage. Great battery, but 5.7K generates heat." }
-];
-
-// --- GAME STATE ---
-let state = {
-    screen: 'menu',
-    dest: null,
-    cam: null,
-    battery: 100,
-    heat: 0,
-    stability: 100,
-    progress: 0,
-    isRecording: false,
-    isStabilizing: false,
-    gameOver: false,
-    won: false,
-    lastTime: 0,
-    mouseX: 0,
-    mouseY: 0
-};
-
-// --- 3D TILT EFFECT ---
-document.addEventListener('mousemove', (e) => {
-    const x = (e.clientX / window.innerWidth - 0.5) * 20;
-    const y = (e.clientY / window.innerHeight - 0.5) * 20;
-    document.getElementById('game-wrapper').style.transform = `rotateY(${x}deg) rotateX(${-y}deg)`;
-});
-
-// --- UI FUNCTIONS ---
-function showScreen(id) {
-    document.querySelectorAll('.screen').forEach(s => s.classList.add('hidden'));
-    document.getElementById(id).classList.remove('hidden');
-    state.screen = id.replace('-screen', '');
-    if (id === 'setup-screen') renderSetup();
-}
-
-function renderSetup() {
-    document.getElementById('destinations-grid').innerHTML = DESTINATIONS.map(d => `
-        <div class="setup-item ${state.dest?.id === d.id ? 'selected' : ''}" onclick="selectDest('${d.id}')">
-            <h3 style="color: var(--matcha);">${d.name}</h3>
-            <p style="font-size: 0.8rem; color: #aaa;">${d.env}</p>
-        </div>
-    `).join('');
-
-    document.getElementById('cameras-grid').innerHTML = CAMERAS.map(c => `
-        <div class="setup-item ${state.cam?.id === c.id ? 'selected' : ''}" onclick="selectCam('${c.id}')">
-            <h3 style="color: var(--matcha);">${c.name}</h3>
-            <p style="font-size: 0.75rem; color: #aaa;">Bat: ${c.battery} | Heat: ${c.heatRes}x | Stab: ${c.stability*100}%</p>
-        </div>
-    `).join('');
-
-    document.getElementById('start-btn').disabled = !(state.dest && state.cam);
-}
-
-// --- GAME LOGIC ---
-function startGame() {
-    state.battery = state.cam.battery;
-    state.heat = 0;
-    state.stability = 100;
-    state.progress = 0;
-    state.isRecording = false;
-    state.isStabilizing = false;
-    state.gameOver = false;
-    state.won = false;
-    
-    document.getElementById('location-overlay').innerText = `📍 ${state.dest.name}`;
-    document.getElementById('rec-indicator').style.opacity = 0;
-    document.getElementById('viewfinder-container').classList.remove('glitch-active');
-    
-    showScreen('game-screen');
-    resizeCanvas();
-    state.lastTime = performance.now();
-    requestAnimationFrame(gameLoop);
-}
-
-function startRecord() { if (!state.gameOver && !state.won) { state.isRecording = true; document.getElementById('rec-indicator').style.opacity = 1; document.getElementById('record-btn').classList.add('recording'); } }
-
-function gameLoop(timestamp) {
-    if (state.screen !== 'game') return;
-    const dt = (timestamp - state.lastTime) / 1000;
-    state.lastTime = timestamp;
-    
-    updatePhysics(dt);
-    renderCanvas();
-    updateHUD();
-    updateEffects();
-    
-    if (!state.gameOver && !state.won) requestAnimationFrame(gameLoop);
-    else endGame();
-}
-
-function updatePhysics(dt) {
-    const d = state.dest, c = state.cam;
-    
-    let drain = state.isRecording ? 2.5 : 0.5;
-    drain *= d.coldMod;
-    state.battery = Math.max(0, state.battery - drain * dt);
-    
-    if (state.isRecording) {
-        let heatGen = 1.5 * (1 / c.heatRes);
-        heatGen *= d.heatMod;
-        state.heat = Math.min(100, state.heat + heatGen * dt);
-    } else {
-        state.heat = Math.max(0, state.heat - 3 * dt);
-    }
-    
-    let targetStability = c.stability * 100;
-    if (state.isStabilizing) targetStability = Math.min(100, targetStability + 30);
-    targetStability -= (d.wind * 40);
-    targetStability = Math.max(0, Math.min(100, targetStability));
-    state.stability += (targetStability - state.stability) * 2 * dt;
-    
-    if (state.isRecording && state.stability > 20 && state.heat < 95) {
-        state.progress = Math.min(100, state.progress + 5 * (state.stability / 100) * dt);
-    }
-    
-    if (state.battery <= 0 || state.heat >= 100) { state.gameOver = true; state.won = false; }
-    if (state.progress >= 100) { state.won = true; state.gameOver = true; }
-}
-
-function updateHUD() {
-    document.getElementById('battery-fill').style.width = state.battery + '%';
-    document.getElementById('battery-fill').style.background = state.battery < 20 ? 'var(--danger)' : '#4caf50';
-    document.getElementById('heat-fill').style.width = state.heat + '%';
-    document.getElementById('heat-fill').style.background = state.heat > 80 ? 'var(--danger)' : '#ff9800';
-    document.getElementById('stability-fill').style.width = state.stability + '%';
-    document.getElementById('stability-fill').style.background = state.stability < 30 ? 'var(--danger)' : '#2196f3';
-    document.getElementById('progress-fill').style.width = state.progress + '%';
-}
-
-function updateEffects() {
-    // Dynamic Heat Overlay
-    const heatOverlay = document.getElementById('heat-overlay');
-    heatOverlay.style.background = `radial-gradient(circle, transparent 40%, rgba(255, 0, 0, ${state.heat / 200}) 100%)`;
-    
-    // Glitch Effect
-    const container = document.getElementById('viewfinder-container');
-    if (state.heat > 85) container.classList.add('glitch-active');
-    else container.classList.remove('glitch-active');
-}
-
-// --- CANVAS RENDERING WITH PARTICLES ---
-const canvas = document.getElementById('game-canvas');
-const ctx = canvas.getContext('2d');
-let particles = [];
-
-function resizeCanvas() {
-    const container = document.getElementById('viewfinder-container');
-    canvas.width = container.clientWidth;
-    canvas.height = container.clientHeight;
-}
-window.addEventListener('resize', resizeCanvas);
-
-class Particle {
-    constructor(type, w, h) {
-        this.type = type;
-        this.x = Math.random() * w;
-        this.y = Math.random() * h;
-        this.size = Math.random() * 3 + 1;
-        this.speedY = type === 'snow' || type === 'sand' ? Math.random() * 2 + 1 : Math.random() * 1 - 0.5;
-        this.speedX = type === 'wind' ? Math.random() * 5 + 2 : Math.random() * 1 - 0.5;
-        this.life = 1;
-    }
-    update(w, h) {
-        this.x += this.speedX;
-        this.y += this.speedY;
-        if (this.y > h) this.y = 0;
-        if (this.x > w) this.x = 0;
-    }
-    draw(ctx) {
-        ctx.fillStyle = this.type === 'snow' ? 'white' : this.type === 'sand' ? '#e9c46a' : this.type === 'neon' ? '#ff006e' : 'rgba(255,255,255,0.5)';
-        ctx.beginPath();
-        ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-        ctx.fill();
-    }
-}
-
-function renderCanvas() {
-    const w = canvas.width, h = canvas.height;
-    
-    // Init particles
-    if (particles.length === 0 || particles[0].type !== state.dest.particle) {
-        particles = [];
-        for(let i=0; i<50; i++) particles.push(new Particle(state.dest.particle, w, h));
-    }
-    
-    const shakeIntensity = (100 - state.stability) / 10;
-    const shakeX = (Math.random() - 0.5) * shakeIntensity;
-    const shakeY = (Math.random() - 0.5) * shakeIntensity;
-    
-    ctx.save();
-    ctx.translate(shakeX, shakeY);
-    
-    // Background Gradient
-    const grad = ctx.createLinearGradient(0, 0, 0, h);
-    grad.addColorStop(0, state.dest.color);
-    grad.addColorStop(1, '#000');
-    ctx.fillStyle = grad;
-    ctx.fillRect(0, 0, w, h);
-    
-    // Draw Particles
-    particles.forEach(p => { p.update(w, h); p.draw(ctx); });
-    
-    // Simple Scenery
-    ctx.fillStyle = 'rgba(0,0,0,0.3)';
-    if (state.dest.id.includes('alps') || state.dest.id.includes('patagonia')) {
-        ctx.beginPath(); ctx.moveTo(0, h); ctx.lineTo(w*0.3, h*0.4); ctx.lineTo(w*0.6, h); ctx.fill();
-        ctx.beginPath(); ctx.moveTo(w*0.4, h); ctx.lineTo(w*0.8, h*0.3); ctx.lineTo(w, h); ctx.fill();
-    } else {
-        ctx.fillStyle = 'rgba(255,255,200,0.6)';
-        ctx.beginPath(); ctx.arc(w*0.7, h*0.3, 40, 0, Math.PI*2); ctx.fill();
-    }
-    
-    // Viewfinder Overlay
-    ctx.strokeStyle = 'rgba(255,255,255,0.4)';
-    ctx.lineWidth = 2;
-    ctx.strokeRect(w*0.1, h*0.1, w*0.8, h*0.8);
-    ctx.beginPath(); ctx.moveTo(w*0.45, h*0.5); ctx.lineTo(w*0.55, h*0.5); ctx.moveTo(w*0.5, h*0.45); ctx.lineTo(w*0.5, h*0.55); ctx.stroke();
-    
-    if (state.isRecording && Math.floor(performance.now() / 500) % 2 === 0) {
-        ctx.fillStyle = 'rgba(255, 0, 0, 0.15)';
-        ctx.fillRect(0, 0, w, h);
-    }
-    
-    ctx.restore();
-}
-
-function endGame() {
-    const title = document.getElementById('result-title');
-    const details = document.getElementById('result-details');
-    const tip = document.getElementById('tip-text');
-    
-    if (state.won) {
-        title.innerText = '🎬 Perfect Shot Captured!';
-        title.style.color = 'var(--gold)';
-        details.innerHTML = `
-            <p>📍 <strong>Location:</strong> ${state.dest.name}</p>
-            <p>📷 <strong>Camera:</strong> ${state.cam.name}</p>
-            <p>🔋 <strong>Battery Left:</strong> ${Math.round(state.battery)}%</p>
-            <p>🔥 <strong>Max Heat:</strong> ${Math.round(state.heat)}%</p>
-        `;
-    } else {
-        title.innerText = '❌ Shoot Failed!';
-        title.style.color = 'var(--danger)';
-        const reason = state.battery <= 0 ? 'Battery died mid-shot.' : 'Camera overheated and shut down.';
-        details.innerHTML = `<p>${reason}</p><p>Progress reached: ${Math.round(state.progress)}%</p>`;
-    }
-    
-    tip.innerText = state.cam.tip + " " + DESTINATIONS.find(d => d.id === state.dest.id).tip;
-    showScreen('result-screen');
-}
-</script>
+<button class="btn" id="another-shoot-btn" type="button">Shoot Another Location</button>
+</section>
+</main>
+<script src="/VideoCameraHoliday/assets/viewfinder-survival.js"></script>
 <!-- === DESIGN-B-FOOTER-START === --><footer class="site-footer">
 <div class="footer-inner">
 <div class="footer-top">
