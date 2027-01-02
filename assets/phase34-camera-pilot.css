@@ -1,0 +1,183 @@
+/* Phase 34: local editorial discovery pilot. Loaded only on home, Start Here and Guides.
+   Keep Design B's colors, the shared header/drawer JS, and existing art. */
+.vch-design-pilot {
+  --vch-panel: #17171e;
+  --vch-edge: #41414d;
+  --vch-quiet: #c5c5ce;
+  --vch-amber: #ffbc2e;
+  --vch-gutter: clamp(1rem, 3vw, 2.5rem);
+}
+.vch-design-pilot .site-header {background: #14141a; border-bottom-color:var(--vch-edge)}
+.vch-design-pilot .site-header-inner {gap: 1rem; padding: .65rem var(--vch-gutter)}
+.vch-design-pilot .site-brand {min-width:0; overflow-wrap:anywhere; font-size:clamp(1rem,1.7vw,1.3rem)}
+.vch-design-pilot .header-nav a,
+.vch-design-pilot .drawer-toggle,
+.vch-design-pilot .icon-btn,
+.vch-design-pilot .drawer-close {min-height:44px}
+.vch-design-pilot .header-nav a {display:flex;align-items:center}
+.vch-design-pilot .icon-btn,.vch-design-pilot .drawer-close {min-width:44px}
+.vch-design-pilot .header-actions {flex-shrink:0}
+.vch-design-pilot :is(a,button,input,summary):focus-visible {
+  outline: 3px solid var(--vch-amber);
+  outline-offset: 3px;
+}
+.vch-design-pilot :is([id="featured"],[id="guides"],[id^="vch-guide-"],#vch-main-content) {scroll-margin-top: 7rem}
+.vch-design-pilot .vch-pilot-hero {
+  background:linear-gradient(135deg,#0b0b0f 0%,#19171a 65%,#201b15 100%);
+  padding:clamp(2rem,5vw,4rem) var(--vch-gutter);
+  text-align:left;
+  overflow:hidden;
+  border-bottom:1px solid var(--vch-edge);
+  isolation:isolate;
+}
+.vch-design-pilot .vch-pilot-hero::before,
+.vch-design-pilot .vch-pilot-hero::after {content:none}
+.vch-design-pilot .vch-pilot-hero .gh-compass {
+  animation:none; opacity:.10; pointer-events:none; z-index:0;
+}
+.vch-design-pilot .vch-pilot-hero .gh-compass i {animation:none}
+.vch-design-pilot .vch-hero-inner {
+  max-width:1140px;margin:auto;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
+  align-items:center;gap:clamp(1rem,4vw,3rem);position:relative;z-index:1;
+}
+.vch-design-pilot .vch-hero-copy {min-width:0;overflow-wrap:anywhere}
+.vch-design-pilot .vch-kicker {
+  color:var(--vch-amber);font-size:.82rem;line-height:1.45;
+  font-weight:700;letter-spacing:.10em;text-transform:uppercase;margin:0 0 .9rem;
+}
+.vch-design-pilot .vch-pilot-hero h1 {
+  font-size:clamp(2rem,4.35vw,3.45rem);
+  line-height:1.12;letter-spacing:-.025em;max-width:22ch;
+  margin:0 0 1rem;color:#f5f4f0;background:none;
+  -webkit-text-fill-color:currentColor;filter:none;animation:none;
+}
+.vch-design-pilot .vch-pilot-hero .lede {
+  font-size:clamp(1rem,1.3vw,1.12rem);line-height:1.6;
+  color:var(--vch-quiet);margin:0 0 1.25rem;max-width:62ch;animation:none;
+}
+.vch-design-pilot .vch-hero-actions {
+  display:flex;flex-wrap:wrap;gap:.65rem;align-items:center;margin-bottom:1rem;
+}
+.vch-design-pilot .vch-hero-actions .btn {
+  display:inline-flex;align-items:center;justify-content:center;min-height:44px;
+  padding:.7rem 1rem;line-height:1.4;margin:0!important;text-align:center;
+}
+.vch-design-pilot .vch-pilot-hero .vch-svg-hero {
+  margin:0!important; min-width:0;align-self:center;
+}
+.vch-design-pilot .vch-svg-hero img {border-radius:16px}
+.vch-design-pilot .vch-svg-hero figcaption {color:var(--vch-quiet)!important}
+.vch-design-pilot .vch-pilot-hero .editorial-source-note {
+  margin: .8rem 0 0;max-width:65ch;text-align:left;
+}
+.vch-design-pilot .vch-pilot-hero .stats {
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;
+  max-width:1140px;margin:1.8rem auto 0;
+}
+.vch-design-pilot .vch-pilot-hero .stat {
+  min-width:0;overflow-wrap:anywhere;background:#17171e;border:1px solid var(--vch-edge);
+  border-radius:12px;padding:.8rem 1rem;text-align:left;animation:none;
+}
+.vch-design-pilot .vch-pilot-hero .stat::before {content:none}
+.vch-design-pilot .vch-pilot-hero .stat:hover {transform:none;box-shadow:none}
+.vch-design-pilot .vch-pilot-hero .stat .num {
+  color:var(--vch-amber);background:none;-webkit-text-fill-color:currentColor;
+  font-size:clamp(1.4rem,3vw,1.85rem);line-height:1.25;text-shadow:none;animation:none;
+}
+.vch-design-pilot .vch-pilot-hero .stat .label {
+  color:var(--vch-quiet);text-transform:none;letter-spacing:.01em;font-size:.84rem;line-height:1.35;
+}
+.vch-design-pilot :is(main.content,article.container) {
+  width:100%;max-width:1220px;padding:clamp(1.5rem,4vw,3rem) var(--vch-gutter) 3rem;
+}
+.vch-design-pilot .vch-route-panel {margin:1.55rem 0 2rem;padding:clamp(1rem,3vw,1.65rem);border:1px solid var(--vch-edge);border-radius:16px;background:#14141a}
+.vch-design-pilot .vch-route-panel h2 {
+  border:0;line-height:1.25;font-size:clamp(1.3rem,2.1vw,1.7rem);
+  padding:0;margin:0 0 1.15rem;color:#f5f4f0;animation:none;
+}
+.vch-design-pilot .vch-route-panel h2::before,.vch-design-pilot .vch-route-panel h2::after {content:none}
+.vch-design-pilot .vch-route-grid,
+.vch-design-pilot :is(.card-grid,.featured-grid,.related-articles) {
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;
+}
+.vch-design-pilot .vch-route-grid {margin:0}
+.vch-design-pilot a.vch-route,
+.vch-design-pilot :is(a.card,a.featured-card,a.related-card) {
+  text-decoration:none!important;min-height:44px;min-width:0;
+  background:var(--vch-panel);border:1px solid var(--vch-edge);border-radius:12px;
+  overflow-wrap:anywhere;box-shadow:none;padding:1.15rem;color:#f5f4f0;
+  transform:none;animation:none;backdrop-filter:none;transition:border-color .15s,background-color .15s;
+}
+.vch-design-pilot a.vch-route {
+  position:relative;display:flex;flex-direction:column;gap:.55rem;padding-right:2.5rem;
+}
+.vch-design-pilot a.vch-route::before,.vch-design-pilot a.vch-route::after,
+.vch-design-pilot :is(a.card,a.featured-card,a.related-card)::before,
+.vch-design-pilot :is(a.card,a.featured-card,a.related-card)::after {content:none}
+.vch-design-pilot :is(a.vch-route,a.card,a.featured-card,a.related-card):is(:hover,:focus-visible) {
+  background:#25232a;border-color:var(--vch-amber);transform:none;box-shadow:none;color:#fff;
+}
+.vch-design-pilot a.vch-route strong {font-size:1.08rem;color:var(--vch-amber);line-height:1.35}
+.vch-design-pilot a.vch-route span:not(.vch-route-arrow),
+.vch-design-pilot :is(a.card,a.featured-card,a.related-card) p {font-size:.95rem;color:var(--vch-quiet);line-height:1.55;margin:0}
+.vch-design-pilot .vch-route-arrow {position:absolute;right:1rem;top:1.15rem;color:var(--vch-amber);font-size:1rem}
+.vch-design-pilot :is(a.card,a.featured-card,a.related-card) :is(h3,h4) {
+  margin:0 0 .65rem;font-size:1.08rem;line-height:1.35;color:#f5f4f0;
+}
+.vch-design-pilot .featured-card h4::before {content:none}
+.vch-design-pilot .vch-guide-jump {
+  display:flex;align-items:center;flex-wrap:wrap;gap:.55rem;margin:0 0 1.5rem;
+}
+.vch-design-pilot article.container .vch-guide-jump a {
+  display:inline-flex;align-items:center;min-height:44px;padding:.55rem 1rem;text-decoration:none;
+  background:#17171e;border:1px solid var(--vch-edge);color:var(--vch-amber);border-radius:10px;
+}
+.vch-design-pilot article.container .vch-guide-jump a:is(:hover,:focus-visible) {background:#25232a;border-color:var(--vch-amber)}
+/* On this guide hub only, avoid continuously animated decorations and invisible-on-load cards. */
+.vch-design-pilot.vch-pilot-guides article.container,
+.vch-design-pilot.vch-pilot-guides article.container *,
+.vch-design-pilot.vch-pilot-guides article.container *::before,
+.vch-design-pilot.vch-pilot-guides article.container *::after {animation:none!important}
+.vch-design-pilot.vch-pilot-guides article.container :is(.card,.featured-card,.author-bio-box,.takeaways) {opacity:1;filter:none}
+@media(max-width:900px){
+ .vch-design-pilot .site-header-inner {flex-wrap:wrap;gap:.5rem .8rem}
+ .vch-design-pilot .header-nav {display:flex;flex-wrap:wrap;order:3;flex:1 0 100%;gap:2px}
+ .vch-design-pilot .header-nav a {padding:.45rem .65rem}
+ .vch-design-pilot .vch-hero-inner {grid-template-columns:minmax(0,1fr);gap:1.25rem}
+ .vch-design-pilot .vch-pilot-hero .stats {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:600px){
+ .vch-design-pilot .site-header {position:relative;top:auto}
+ .vch-design-pilot .site-brand {flex:1 1 0}
+ .vch-design-pilot .header-actions {gap:.4rem}
+ .vch-design-pilot .drawer-toggle {padding:.6rem .75rem}
+ .vch-design-pilot .header-nav a {font-size:.85rem}
+ .vch-design-pilot .vch-hero-actions .btn {width:100%}
+ .vch-design-pilot .vch-pilot-hero .stats {margin-top:1.1rem;gap:8px}
+ .vch-design-pilot .vch-pilot-hero .stat {padding:.7rem}
+ .vch-design-pilot .vch-route-panel {padding:1rem}
+}
+@media(prefers-reduced-motion:reduce){
+ .vch-design-pilot *,
+ .vch-design-pilot *::before,
+ .vch-design-pilot *::after {animation:none!important;transition:none!important}
+}
+/* The legacy guide hub has more-specific inline in-text-link rules. Keep
+   the two new navigation patterns as cards/controls, not gradient underlines. */
+.vch-design-pilot.vch-pilot-guides article.container .vch-route-grid a.vch-route {
+  background:var(--vch-panel);padding:1.15rem 2.5rem 1.15rem 1.15rem;
+  border-radius:12px;color:#f5f4f0;transition:border-color .15s,background-color .15s;
+}
+.vch-design-pilot.vch-pilot-guides article.container .vch-route-grid a.vch-route:is(:hover,:focus-visible) {
+  background:#25232a;color:#fff;border-color:var(--vch-amber);
+}
+.vch-design-pilot.vch-pilot-guides article.container .vch-guide-jump a:not(.btn) {
+  background:#17171e;padding:.55rem 1rem;border-radius:10px;color:var(--vch-amber);transition:border-color .15s,background-color .15s;
+}
+.vch-design-pilot.vch-pilot-guides article.container .vch-guide-jump a:not(.btn):is(:hover,:focus-visible) {
+  background:#25232a;color:var(--vch-amber);border-color:var(--vch-amber);
+}
+@media(prefers-reduced-motion:reduce){
+ .vch-design-pilot.vch-pilot-guides article.container .vch-route-grid a.vch-route,
+ .vch-design-pilot.vch-pilot-guides article.container .vch-guide-jump a:not(.btn) {transition:none!important}
+}
