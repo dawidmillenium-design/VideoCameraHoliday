@@ -1,0 +1,241 @@
+{
+  "verified_date_utc": "2027-01-02",
+  "channel": "https://www.youtube.com/@bloggerstravel",
+  "channel_title": "homeless blogger on global travel",
+  "verification_scope": "Official YouTube oEmbed responses HTTP 200 with matching author URL and supplied embed iframe. Titles and described topics, not independently watched or authenticated original footage; no playback guarantee. No explicit music clips included.",
+  "videos": [
+    {
+      "id": "LcRtEytPNAo",
+      "source_title": "6 o'clock in the morning, before sunrise 🌄 fortaleza beach with modern architecture and sculpture ",
+      "source_url": "https://www.youtube.com/watch?v=LcRtEytPNAo",
+      "oembed_status": 200,
+      "display_title": "Fortaleza beach before sunrise",
+      "category": "Brazil",
+      "context": "Sunrise travel composition and coastal architecture; camera model unspecified.",
+      "related_guide": "destinations/best-cameras-beach-holidays.html",
+      "embedded_on_pages": [
+        "camera-tests.html",
+        "destinations/best-cameras-beach-holidays.html"
+      ]
+    },
+    {
+      "id": "yBi6FUFfWgc",
+      "source_title": "Insta 360 X5 tiny planet of Fortaleza beach walk Brazil Modern City",
+      "source_url": "https://www.youtube.com/watch?v=yBi6FUFfWgc",
+      "oembed_status": 200,
+      "display_title": "Fortaleza beach walk — Insta360 X5 tiny planet",
+      "category": "Brazil",
+      "context": "Uploader identifies the X5 and tiny-planet framing in Fortaleza.",
+      "related_guide": "reviews/insta360-x5-review.html",
+      "embedded_on_pages": [
+        "camera-tests.html",
+        "reviews/insta360-x5-review.html"
+      ]
+    },
+    {
+      "id": "pAggU_eGBYE",
+      "source_title": "skyline view of fortaleza hotel zone",
+      "source_url": "https://www.youtube.com/watch?v=pAggU_eGBYE",
+      "oembed_status": 200,
+      "display_title": "Fortaleza hotel-zone skyline",
+      "category": "Brazil",
+      "context": "A city skyline clip; camera model unspecified.",
+      "related_guide": "destinations/best-cameras-city-breaks.html",
+      "embedded_on_pages": [
+        "camera-tests.html",
+        "destinations/best-cameras-city-breaks.html"
+      ]
+    },
+    {
+      "id": "sogIapYPUTs",
+      "source_title": "Insta360 X5 holiday video camera tasted in lake Hanoi Vietnam. Morning rooftop lake view",
+      "source_url": "https://www.youtube.com/watch?v=sogIapYPUTs",
+      "oembed_status": 200,
+      "display_title": "Hanoi rooftop lake view — Insta360 X5",
+      "category": "Vietnam",
+      "context": "Uploader identifies Hanoi and X5 rooftop footage; no measured camera performance asserted.",
+      "related_guide": "city-through-the-lens/hanoi-interview-preview.html",
+      "embedded_on_pages": [
+        "camera-tests.html",
+        "city-through-the-lens/hanoi-interview-preview.html"
+      ]
+    },
+    {
+      "id": "YWpmLYde99s",
+      "source_title": "Insta360 X5 Hanoi Vietnam New City Development ",
+      "source_url": "https://www.youtube.com/watch?v=YWpmLYde99s",
+      "oembed_status": 200,
+      "display_title": "Hanoi city development — Insta360 X5",
+      "category": "Vietnam",
+      "context": "City architecture footage labeled as X5 by the uploader.",
+      "related_guide": "destinations/vietnam-camera-guide.html",
+      "embedded_on_pages": [
+        "camera-tests.html",
+        "destinations/vietnam-camera-guide.html"
+      ]
+    },
+    {
+      "id": "5PYEdRkayvE",
+      "source_title": "Zanzibar north beach Tanzania Africa 4satr beach resort with insta360 X5",
+      "source_url": "https://www.youtube.com/watch?v=5PYEdRkayvE",
+      "oembed_status": 200,
+      "display_title": "Zanzibar north beach — Insta360 X5",
+      "category": "Tanzania",
+      "context": "A beach-resort location clip labeled X5; resort rating not independently verified.",
+      "related_guide": "destinations/best-cameras-beach-holidays.html",
+      "embedded_on_pages": [
+        "camera-tests.html",
+        "destinations/best-cameras-beach-holidays.html"
+      ]
+    },
+    {
+      "id": "1gqozL05z-4",
+      "source_title": "DJI OSMO ACTION 6 tasted outside male airport during hot weather ",
+      "source_url": "https://www.youtube.com/watch?v=1gqozL05z-4",
+      "oembed_status": 200,
+      "display_title": "DJI Osmo Action 6 — outside Malé airport",
+      "category": "Maldives",
+      "context": "Uploader identifies an airport clip in hot weather; no temperature or thermal limit measured here.",
+      "related_guide": "reviews/dji-osmo-action-6-review.html",
+      "embedded_on_pages": [
+        "camera-tests.html"
+      ]
+    },
+    {
+      "id": "UBlh7-46eFo",
+      "source_title": "Insta350 X5 Maldives maafushi island. Rooftop swimming pool with ocean view",
+      "source_url": "https://www.youtube.com/watch?v=UBlh7-46eFo",
+      "oembed_status": 200,
+      "display_title": "Maafushi rooftop ocean view",
+      "category": "Maldives",
+      "context": "Uploader identifies Maafushi island; camera spelling in the source title is inconsistent, so model not asserted.",
+      "related_guide": "destinations/maldives-camera-guide.html",
+      "embedded_on_pages": [
+        "camera-tests.html",
+        "destinations/maldives-camera-guide.html"
+      ]
+    },
+    {
+      "id": "-aOaznWSg0k",
+      "source_title": "DJI OSMO ACTION 6 MALDIVES DEEP DIVE",
+      "source_url": "https://www.youtube.com/watch?v=-aOaznWSg0k",
+      "oembed_status": 200,
+      "display_title": "DJI Osmo Action 6 — Maldives deep dive",
+      "category": "Maldives",
+      "context": "Underwater example; not a depth rating or waterproof certification.",
+      "related_guide": "destinations/maldives-underwater-camera-guide.html",
+      "embedded_on_pages": [
+        "camera-tests.html"
+      ]
+    },
+    {
+      "id": "7yxFFJ7ROwk",
+      "source_title": "DJI OSMO ACTION 6 2026",
+      "source_url": "https://www.youtube.com/watch?v=7yxFFJ7ROwk",
+      "oembed_status": 200,
+      "display_title": "DJI Osmo Action 6 travel clip",
+      "category": "Camera examples",
+      "context": "Camera identified by uploader; location and settings not established by the title.",
+      "related_guide": "reviews/dji-osmo-action-6-review.html",
+      "embedded_on_pages": [
+        "camera-tests.html"
+      ]
+    },
+    {
+      "id": "8FEwgKEJcXU",
+      "source_title": "beautiful deep diving and colorful big fished video by new DJI OSMO ACTION 6 MALDIVES",
+      "source_url": "https://www.youtube.com/watch?v=8FEwgKEJcXU",
+      "oembed_status": 200,
+      "display_title": "DJI Osmo Action 6 — Maldives fish footage",
+      "category": "Maldives",
+      "context": "Uploader labels this as dive footage; no test depth, settings or species identification verified.",
+      "related_guide": "destinations/maldives-underwater-camera-guide.html",
+      "embedded_on_pages": [
+        "camera-tests.html",
+        "destinations/maldives-underwater-camera-guide.html"
+      ]
+    },
+    {
+      "id": "ufz3kVZ-FmU",
+      "source_title": "tiger shark in deep dive MALDIVES.",
+      "source_url": "https://www.youtube.com/watch?v=ufz3kVZ-FmU",
+      "oembed_status": 200,
+      "display_title": "Maldives shark dive clip",
+      "category": "Maldives",
+      "context": "Uploader describes a tiger shark dive; species and location details are not independently verified.",
+      "related_guide": "destinations/maldives-underwater-camera-guide.html",
+      "embedded_on_pages": [
+        "camera-tests.html",
+        "destinations/maldives-underwater-camera-guide.html"
+      ]
+    },
+    {
+      "id": "gRWhgo0KBqY",
+      "source_title": "Memories from huahahahhachina Peru South America ",
+      "source_url": "https://www.youtube.com/watch?v=gRWhgo0KBqY",
+      "oembed_status": 200,
+      "display_title": "Peru desert oasis travel clip",
+      "category": "Peru",
+      "context": "Uploader describes a Peru travel memory; precise camera and settings not independently verified.",
+      "related_guide": "destinations/best-cameras-desert-travel.html",
+      "embedded_on_pages": [
+        "camera-tests.html"
+      ]
+    },
+    {
+      "id": "iv2oA0adFas",
+      "source_title": "Dubai Palm Jumeria aerial view with insta360 X5 holiday video camera. is too not for a me and camera",
+      "source_url": "https://www.youtube.com/watch?v=iv2oA0adFas",
+      "oembed_status": 200,
+      "display_title": "Palm Jumeirah aerial view — Insta360 X5",
+      "category": "Dubai",
+      "context": "Uploader identifies the X5 and Palm Jumeirah; no flight method or permit inferred.",
+      "related_guide": "destinations/dubai-travel-guide.html",
+      "embedded_on_pages": [
+        "camera-tests.html",
+        "destinations/dubai-travel-guide.html"
+      ]
+    },
+    {
+      "id": "OZllHm1YTQc",
+      "source_title": "new mall with old Spanish city design shoot by insta360 X5",
+      "source_url": "https://www.youtube.com/watch?v=OZllHm1YTQc",
+      "oembed_status": 200,
+      "display_title": "Spanish-style mall architecture — Insta360 X5",
+      "category": "Camera examples",
+      "context": "Uploader labels the camera and architecture style; city not established by the title.",
+      "related_guide": "reviews/insta360-x5-review.html",
+      "embedded_on_pages": [
+        "camera-tests.html"
+      ]
+    },
+    {
+      "id": "_omxvAX4XTM",
+      "source_title": "view of the casino in Macau from henqing port #insta360",
+      "source_url": "https://www.youtube.com/watch?v=_omxvAX4XTM",
+      "oembed_status": 200,
+      "display_title": "Macau skyline view from Hengqin port",
+      "category": "China / Macau",
+      "context": "Uploader identifies the view; capture location details and camera model not independently verified.",
+      "related_guide": "destinations/best-cameras-city-breaks.html",
+      "embedded_on_pages": [
+        "camera-tests.html",
+        "destinations/best-cameras-city-breaks.html"
+      ]
+    },
+    {
+      "id": "9HYm3yaQwLM",
+      "source_title": "insta 360 tiny planet 😄 tiny global tourist. Santorini is worse than Boracay. #tinyisland #insta360",
+      "source_url": "https://www.youtube.com/watch?v=9HYm3yaQwLM",
+      "oembed_status": 200,
+      "display_title": "Santorini tiny-planet travel clip",
+      "category": "Greece",
+      "context": "Uploader labels the visual effect and destination; this is a personal travel perspective, not a destination ranking.",
+      "related_guide": "destinations/santorini-camera-guide.html",
+      "embedded_on_pages": [
+        "camera-tests.html",
+        "destinations/santorini-camera-guide.html"
+      ]
+    }
+  ]
+}
