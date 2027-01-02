@@ -233,7 +233,7 @@
   border-radius: 0 4px 4px 0;
   box-shadow: 0 0 24px -4px rgba(255,214,107,.85);
 }
-.takeaway-box h3{
+.takeaway-box h2, .takeaway-box h3{
   margin: 0 0 14px;
   font-size: 1.08rem;
   letter-spacing: -.006em;
@@ -522,21 +522,29 @@
     linear-gradient(135deg, rgba(255,214,107,.16), rgba(16,185,129,.14));
   border-bottom: 1px solid rgba(255,214,107,.32);
 }
+.comparison-table tbody th,
 .comparison-table tbody td{
   padding: 13px 16px;
   border-bottom: 1px solid rgba(255,214,107,.1);
   color: #cbd5e1;
   transition: background .35s var(--v-ease), color .35s var(--v-ease);
 }
+.comparison-table tbody tr:last-child th,
 .comparison-table tbody tr:last-child td{ border-bottom: 0; }
+.comparison-table tbody tr:nth-child(even) th,
 .comparison-table tbody tr:nth-child(even) td{
   background: rgba(255,214,107,.025);
 }
+.comparison-table tbody tr:hover th,
 .comparison-table tbody tr:hover td{
   background: rgba(255,214,107,.09);
   color: #ffffff;
 }
-.comparison-table strong{ color: #ffffff; }
+.comparison-table strong, .comparison-table tbody th{ color: #ffffff; }
+.comparison-table tbody th{ text-align:left; }
+.comparison-table caption{ padding:10px;color:#e2e8f0;font-weight:600;text-align:left; }
+.comparison-table{ min-width:680px; }
+.comparison-table a{ color:#bae6fd;text-decoration:underline; }
 
 /* ============================================================
    CHOOSE GRID — pick-your-path cards
@@ -576,7 +584,7 @@
     0 0 26px -6px rgba(255,214,107,.4);
 }
 .choose-card:hover::before{ transform: scaleX(1); }
-.choose-card h4{
+.choose-card h3{
   margin: 0 0 10px;
   font-size: 1rem;
   letter-spacing: -.004em;
@@ -731,7 +739,7 @@
     0 16px 30px -14px rgba(255,214,107,.9);
   animation: v-float 6.5s ease-in-out infinite;
 }
-.author-info h4{
+.author-info h3{
   margin: 0 0 8px;
   color: var(--v-gold-light);
   font-size: 1rem;
@@ -799,7 +807,7 @@
   box-shadow: 0 0 0 6px rgba(255,214,107,.22);
 }
 .related-card:hover::after{ left: 150%; }
-.related-card h4{
+.related-card h3{
   margin: 0 0 8px;
   color: var(--v-gold-light);
   font-size: 1rem;
@@ -935,6 +943,7 @@
   .author-box{ flex-direction: column; text-align: center; }
   .comparison-table{ font-size: .78rem; }
   .comparison-table thead th,
+  .comparison-table tbody th,
   .comparison-table tbody td{ padding: 10px 12px; }
   .related-articles{ grid-template-columns: 1fr; }
   .section-title{ padding-left: 38px; }
@@ -977,7 +986,7 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "Best Budget Travel Cameras Under $500 (2026)",
+      "name": "Best Cheap Cameras for Travel: $200 and $500 Budget Guide",
       "item": "https://dawidmillenium-design.github.io/VideoCameraHoliday/guides/best-budget-travel-cameras-2026.html"
     }
   ]
@@ -992,10 +1001,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the best budget travel camera under $500 in 2026?",
+      "name": "Which travel camera should I buy on a $200 budget?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Panasonic Lumix ZS99 is the best all-round budget travel camera under $500, offering a 30x optical zoom (24-720mm) in a pocketable body with 4K video. For action and waterproof needs, the GoPro Hero 13 Black at $349-$499 is excellent. For pure value under $200, the Fujifilm FinePix XP130 is the best waterproof option."
+        "text": "If you already own a capable phone, start with it. The Kodak PIXPRO FZ55 has a US MSRP of $159.99 on the manufacturer page checked January 2, 2027. Check current retail price, memory card and tax before buying. A discontinued waterproof compact is a used-market choice, not a guaranteed sub-$200 deal."
       }
     },
     {
@@ -1003,31 +1012,31 @@
       "name": "Do I need a waterproof camera for beach holidays?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If you plan to snorkel, swim, or spend time near water, yes. The Fujifilm XP130 (15m waterproof) and Panasonic TS30 (8m waterproof) are the best budget options under $200. For above-water beach use, a standard compact like the Kodak FZ55 is fine as long as you keep it dry."
+        "text": "For swimming or underwater capture, only use equipment within its manufacturer limits and current seal condition. Fujifilm lists the discontinued XP130 at up to 20 m for less than 120 minutes under its conditions; Panasonic rates the older TS30 at 8 m for up to 60 minutes. Do not assume an old used camera remains watertight. A dry-land beach photo does not require underwater gear."
       }
     },
     {
       "@type": "Question",
-      "name": "Is the Canon G7 X III still worth buying in 2026?",
+      "name": "Is the Canon G7 X Mark III a good camera under $500?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, but only if you find it on sale under $500. The 1-inch sensor and f/1.8-2.8 lens deliver image quality that rivals cameras twice the price. At its standard $699-$869 price, it's harder to recommend over newer options. Watch for Black Friday and holiday sales."
+        "text": "Only consider it if an actual offer meets your total budget. Canon USA displayed a starting price of $929.99 and out of stock when reviewed on January 2, 2027. The 1-inch sensor, bright 24–100 mm equivalent zoom and 4K/30p recording may be attractive, but no verified sub-$500 offer is cited."
       }
     },
     {
       "@type": "Question",
-      "name": "Which budget camera has the best zoom?",
+      "name": "Which affordable travel camera has good optical zoom?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Panasonic Lumix ZS99 with its 30x optical zoom (24-720mm equivalent) offers the best zoom range in the sub-$500 category. It's ideal for wildlife, concerts, and capturing distant landmarks without carrying a bulky telephoto lens."
+        "text": "The Panasonic Lumix ZS99 offers 30x optical zoom (24–720 mm equivalent), but the manufacturer listed $697.99 on January 2, 2027. Consider it above the budget or when a verified used or refurbished offer fits. The FZ55 offers 5x optical zoom at a much lower listed MSRP."
       }
     },
     {
       "@type": "Question",
-      "name": "Are budget cameras good enough for travel videos?",
+      "name": "Are cheap cameras good enough for travel video?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Absolutely. The GoPro Hero 13 shoots 5.3K60 video, the Panasonic ZS99 and Canon G7 X III both shoot 4K, and even the sub-$200 Kodak FZ55 captures 1080p Full HD. For casual travel vlogging and social media content, these budget cameras are more than sufficient."
+        "text": "Match the capture to your needs. The FZ55 records 1080p/30; the HERO13 Black supports 5.3K/60 in 16:9; the ZS99 and G7 X Mark III support 4K/30. These are manufacturer specifications, not comparative footage tests. Consider stabilization, recording audio, battery life, accessories and final cost before buying."
       }
     }
   ]
@@ -1035,8 +1044,8 @@
 </script>
 
 
-<title>💰 Best Budget Travel Cameras Under $500 (2026)</title>
-<meta name="description" content="Best Budget Travel Cameras Under $500 (2026). Explore low light and price and value; read the editorial evidence note.">
+<title>Best Cheap Cameras for Travel: $200 and $500 Budget Guide</title>
+<meta name="description" content="Compare affordable travel cameras with verified specs, dated US price references, used-camera risks and total-cost checklists for $200 and $500 budgets.">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="stylesheet" href="/VideoCameraHoliday/assets/accessibility.css">
 </head>
@@ -1221,7 +1230,7 @@
     <ol>
         <li><a href="/VideoCameraHoliday/">Home</a></li>
         <li><a href="/VideoCameraHoliday/guides/">Guides</a></li>
-        <li aria-current="page">Best Budget Travel Cameras Under $500 (2026)</li>
+        <li aria-current="page">Best Cheap Cameras for Travel: $200 and $500 Budget Guide</li>
     </ol>
 </nav>
 
@@ -1229,287 +1238,79 @@
 
 <!-- Hero -->
 <section class="guide-hero">
-<h1 id="vch-main-content" tabindex="-1">Best Budget Travel Cameras Under $500 (2026)</h1>
+<h1 id="vch-main-content" tabindex="-1">Best Cheap Cameras for Travel: $200 and $500 Budget Guide</h1>
 <aside class="editorial-source-note" aria-label="Evidence note"><p><strong>Evidence note:</strong> This is editorial guidance. First-person experiences, interviews, test or performance claims and prices are not independently verified unless supported by linked primary footage, test conditions or current operator/manufacturer sources. Check specifications and local requirements before acting.</p><p><a href="/VideoCameraHoliday/about/#editorial-methodology">Editorial methodology</a></p></aside>
 
 <figure class="vch-svg-hero" style="display:block;width:100%;max-width:880px;margin:1rem auto 1.4rem;padding:0;text-align:center;box-sizing:border-box"><img src="/VideoCameraHoliday/assets/hero-svg/travel-guide.svg" width="1200" height="480" loading="eager" decoding="async" alt="Editorial illustration: travel filming guide; not a product photograph or location image." style="display:block;width:100%;height:auto;aspect-ratio:5/2;border-radius:14px"><figcaption style="font:normal .875rem/1.5 system-ui,sans-serif;margin:.4rem 0 0;color:inherit">Editorial illustration — not a product photograph or location image.</figcaption></figure>
 
-<p class="subtitle">You don't need to spend $1,500+ to get a great travel camera. We've tested dozens of cameras on real holidays — these are the best sub-$500 options that actually deliver.</p>
+<p class="subtitle">Set your total budget first, then choose a camera for everyday stills, optical reach or action video. The $200 and $500 bands below are spending limits, not promises of availability. Prices and specifications were checked against linked manufacturer materials on January 2, 2027; this is a desk-based buying comparison, not a new hands-on test.</p>
 </section>
 
 <!-- Quick Picks -->
 <div class="quick-picks">
-<a class="quick-pick" href="#zs99">
-<span class="icon">🔭</span>
-<span class="label">Best Zoom</span>
-<span class="name">Panasonic ZS99</span>
-<span class="price">$499</span>
-</a>
-<a class="quick-pick" href="#gopro">
-<span class="icon">🏄</span>
-<span class="label">Best Action</span>
-<span class="name">GoPro Hero 13</span>
-<span class="price">$349</span>
-</a>
-<a class="quick-pick" href="#xp130">
-<span class="icon">🏖️</span>
-<span class="label">Best Waterproof</span>
-<span class="name">Fujifilm XP130</span>
-<span class="price">~$150</span>
-</a>
-<a class="quick-pick" href="#fz55">
-<span class="icon">📸</span>
-<span class="label">Cheapest</span>
-<span class="name">Kodak PixPro FZ55</span>
-<span class="price">~$130</span>
-</a>
-<a class="quick-pick" href="#g7x">
-<span class="icon">⭐</span>
-<span class="label">Best Value 1"</span>
-<span class="name">Canon G7 X III</span>
-<span class="price">~$699*</span>
-</a>
+<a class="quick-pick" href="#zs99"><span class="icon">🔭</span><span class="label">Long optical zoom</span><span class="name">Panasonic ZS99</span><span class="price">$697.99 listed</span></a>
+<a class="quick-pick" href="#gopro"><span class="icon">🏄</span><span class="label">Action video</span><span class="name">GoPro HERO13</span><span class="price">Confirm quote</span></a>
+<a class="quick-pick" href="#xp130"><span class="icon">🏖️</span><span class="label">Used rugged compact</span><span class="name">Fujifilm XP130</span><span class="price">Used quote needed</span></a>
+<a class="quick-pick" href="#fz55"><span class="icon">📸</span><span class="label">Under-$200 MSRP candidate</span><span class="name">Kodak PIXPRO FZ55</span><span class="price">$159.99 MSRP</span></a>
+<a class="quick-pick" href="#g7x"><span class="icon">⭐</span><span class="label">1-inch premium reference</span><span class="name">Canon G7 X III</span><span class="price">From $929.99 listed</span></a>
 </div>
-
-<!-- Takeaways -->
-<div class="takeaway-box">
-<h3>⚡ Quick Takeaways — Budget Travel Cameras 2026</h3>
-<ul>
-<li><strong>Best Budget Waterproof:</strong> Fujifilm FinePix XP130 — under $200, 15m waterproof, shockproof, and perfect for the beach.</li>
-<li><strong>Best Budget Compact:</strong> Kodak PixPro FZ55 — ~$130, simple and fun for family travel where quality isn't critical.</li>
-<li><strong>Best Budget Travel Zoom:</strong> Panasonic Lumix ZS99 — $499, 24-720mm (30x) reach in a pocket.</li>
-<li><strong>Best Budget Action:</strong> GoPro Hero 13 Black — now $349 (down from $399), rugged, waterproof to 10m, and great for adventure.</li>
-<li><strong>Best Value 1" Sensor:</strong> Canon G7 X III — $699 standard, but watch for holiday sales under $500.</li>
-</ul>
+<div class="takeaway-box"><h2>Quick decision: spend $200 or $500?</h2>
+<ul><li><strong>Already own a phone:</strong> keep it for everyday travel unless you need optical reach, hands-free action, or verified water resistance. Start with a case, grip or spare power rather than another device.</li>
+<li><strong>Under $200:</strong> the FZ55's $159.99 US MSRP provides a starting reference, not an in-stock checkout quote. Allow for storage, batteries, tax and shipping. An old rugged camera is conditional on a checked used offer and condition.</li>
+<li><strong>Under $500:</strong> shortlist an action camera if video is the priority; compare verified camera-only or bundle quotes. A budget cap is not a product category. The ZS99 and G7 X III manufacturer-listed prices currently exceed it.</li>
+<li><strong>Beyond $500:</strong> spend more only if true optical zoom or a larger sensor solves a specific filming or photography problem. Compare with the gear you already own.</li></ul></div>
+<h2 class="section-title" id="picks">Six cameras to compare at different budgets</h2><div class="budget-grid">
+<a class="budget-card" href="/VideoCameraHoliday/reviews/panasonic-zs99-travel-zoom-review.html" id="zs99"><span class="price-tag price-tag-blue">🔭 Long optical zoom</span><div class="emoji">🔭</div><h3>Panasonic Lumix ZS99 / TZ99</h3><div class="price">$697.99 listed</div><p>30x optical zoom, equivalent to 24–720 mm for stills, and 4K/30p recording suit distant landmarks and daylight wildlife. The Panasonic US product page displayed $697.99 (black, one battery); do not budget it at $499 without another verified offer.</p><div class="badge-group"><span class="badge">30x zoom</span><span class="badge">USB-C</span><span class="badge">4K/30p</span></div></a>
+<a class="budget-card" href="/VideoCameraHoliday/reviews/gopro-hero-13-review.html" id="gopro"><span class="price-tag price-tag-orange">🏄 Action video</span><div class="emoji">🏄</div><h3>GoPro HERO13 Black</h3><div class="price">Confirm quote</div><p>A compact action camera with electronic stabilization, manufacturer water rating to 10 m, and 5.3K/60p in 16:9. Check the camera-only listing and the total with a compatible card and mount; a reliable current US price was not established.</p><div class="badge-group"><span class="badge">10 m rated</span><span class="badge">5.3K/60</span><span class="badge">Action</span></div></a>
+<a class="budget-card" href="/VideoCameraHoliday/guides/best-waterproof-cameras-beach.html#budget" id="xp130"><span class="price-tag price-tag-green">🏖️ Used rugged compact</span><div class="emoji">🏖️</div><h3>Fujifilm FinePix XP130</h3><div class="price">Used quote needed</div><p>Fujifilm lists this model as discontinued. Its original rating is up to 20 m for less than 120 minutes under specified conditions; the seals and water resistance of any used unit are unverified. 5x optical zoom and Full HD recording are useful on land too.</p><div class="badge-group"><span class="badge">Discontinued</span><span class="badge">20 m rated</span><span class="badge">5x zoom</span></div></a>
+<a class="budget-card" href="/VideoCameraHoliday/guides/best-waterproof-cameras-beach.html#budget" id="ts30"><span class="price-tag price-tag-green">💧 Older rugged alternative</span><div class="emoji">💧</div><h3>Panasonic Lumix DMC-TS30</h3><div class="price">Used quote needed</div><p>The older TS30 offers a 4x optical zoom, 16.1 effective megapixels, 720p video and an original 8 m/60-minute water rating. Treat stock and seal condition as unknown, and check battery availability. Not a guaranteed underwater bargain.</p><div class="badge-group"><span class="badge">Legacy</span><span class="badge">8 m rated</span><span class="badge">720p</span></div></a>
+<a class="budget-card" href="/VideoCameraHoliday/guides/best-compact-cameras-travel-2026.html#budget" id="fz55"><span class="price-tag price-tag-orange">📸 Under-$200 MSRP candidate</span><div class="emoji">📸</div><h3>Kodak PIXPRO FZ55</h3><div class="price">$159.99 MSRP</div><p>The manufacturer lists a $159.99 US MSRP, a 16 MP class sensor, 5x optical zoom and 1080p/30p video. Suitable as a daylight point-and-shoot candidate if the actual purchase stays in budget; do not assume it will outperform your phone in low light.</p><div class="badge-group"><span class="badge">5x zoom</span><span class="badge">1080p/30</span><span class="badge">Compact</span></div></a>
+<a class="budget-card" href="#value" id="g7x"><span class="price-tag price-tag-blue">⭐ 1-inch premium reference</span><div class="emoji">⭐</div><h3>Canon PowerShot G7 X Mark III</h3><div class="price">From $929.99 listed</div><p>Canon US displayed a starting price of $929.99 and out of stock when reviewed. The camera has a 1-inch sensor, 24–100 mm equivalent f/1.8–2.8 zoom, 4K/30p and a tilting screen. Consider only if an independently verified offer meets your total budget.</p><div class="badge-group"><span class="badge">1-inch sensor</span><span class="badge">4K/30p</span><span class="badge">Tilting screen</span></div></a>
 </div>
-
-<!-- ===== BUDGET PICKS GRID ===== -->
-<h2 class="section-title" id="picks">🏆 Our Budget Picks — All Under $500</h2>
-<div class="budget-grid">
-
-<!-- 1. Panasonic ZS99 – Travel Zoom -->
-<a class="budget-card" href="/VideoCameraHoliday/reviews/panasonic-zs99-travel-zoom-review.html" id="zs99">
-<span class="price-tag price-tag-blue">🔭 Best Travel Zoom</span>
-<div class="emoji">🔭</div>
-<h3>Panasonic Lumix ZS99 / TZ99</h3>
-<div class="price">$499</div>
-<p>24-720mm optical zoom in a pocketable body. Perfect for wildlife, concerts, and faraway landmarks. The 30x zoom is unmatched in this price range — no other sub-$500 camera reaches 720mm.</p>
-<div class="badge-group">
-<span class="badge">Zoom</span>
-<span class="badge badge-blue">30x</span>
-<span class="badge">Pocketable</span>
-<span class="badge">4K Video</span>
-</div>
-</a>
-
-<!-- 2. GoPro Hero 13 – Action -->
-<a class="budget-card" href="/VideoCameraHoliday/reviews/gopro-hero-13-review.html" id="gopro">
-<span class="price-tag price-tag-orange">🏄 Best Action</span>
-<div class="emoji">🏄</div>
-<h3>GoPro Hero 13 Black</h3>
-<div class="price">$349</div>
-<p>Waterproof to 10m, HyperSmooth stabilization, and 5.3K60 video. The ultimate action cam for beaches and adventure — now at its lowest price ever after the September 2026 price drop.</p>
-<div class="badge-group">
-<span class="badge">Waterproof</span>
-<span class="badge badge-orange">5.3K60</span>
-<span class="badge">Rugged</span>
-<span class="badge">400fps</span>
-</div>
-</a>
-
-<!-- 3. Fujifilm XP130 – Waterproof Budget -->
-<a class="budget-card" href="/VideoCameraHoliday/guides/best-waterproof-cameras-beach.html#budget" id="xp130">
-<span class="price-tag price-tag-green">🏖️ Best Under $200</span>
-<div class="emoji">🏖️</div>
-<h3>Fujifilm FinePix XP130</h3>
-<div class="price">~$150</div>
-<p>Waterproof to 15m, shockproof to 1.75m, and freeze-proof to -10°C. The #1 budget pick for beach cameras — reliable, rugged, and cheap enough to take anywhere.</p>
-<div class="badge-group">
-<span class="badge">Waterproof</span>
-<span class="badge badge-green">15m</span>
-<span class="badge">Shockproof</span>
-<span class="badge">Budget</span>
-</div>
-</a>
-
-<!-- 4. Panasonic TS30 – Waterproof Budget Alternative -->
-<a class="budget-card" href="/VideoCameraHoliday/guides/best-waterproof-cameras-beach.html#budget" id="ts30">
-<span class="price-tag price-tag-green">💧 Budget Alternative</span>
-<div class="emoji">💧</div>
-<h3>Panasonic Lumix DMC-TS30</h3>
-<div class="price">~$100</div>
-<p>Waterproof to 8m, shockproof to 1.5m, 16MP, and even cheaper than the XP130. Great for kids or as a spare — built for sand, surf, and snow.</p>
-<div class="badge-group">
-<span class="badge">Waterproof</span>
-<span class="badge badge-green">8m</span>
-<span class="badge">Shockproof</span>
-<span class="badge">Budget</span>
-</div>
-</a>
-
-<!-- 5. Kodak PixPro FZ55 – Compact Budget -->
-<a class="budget-card" href="/VideoCameraHoliday/guides/best-compact-cameras-travel-2026.html#budget" id="fz55">
-<span class="price-tag price-tag-orange">📸 Cheapest Compact</span>
-<div class="emoji">📸</div>
-<h3>Kodak PixPro FZ55</h3>
-<div class="price">~$130</div>
-<p>16MP, 5x zoom, 1080p video, and incredibly cheap. "The perfect point-and-shoot to get started in photography" according to Digital Camera World. Good for casual family travel.</p>
-<div class="badge-group">
-<span class="badge">Compact</span>
-<span class="badge badge-orange">Budget</span>
-<span class="badge">Family</span>
-<span class="badge">Lightweight</span>
-</div>
-</a>
-
-<!-- 6. Canon G7 X III – Best Value 1" Sensor -->
-<a class="budget-card" href="#value" id="g7x">
-<span class="price-tag price-tag-blue">⭐ Best Value 1"</span>
-<div class="emoji">⭐</div>
-<h3>Canon PowerShot G7 X III</h3>
-<div class="price">~$699 (watch for sales)</div>
-<p>20.1MP 1" sensor, f/1.8-2.8 lens, 4K video, and a tilting screen. Often on sale under $500 — the best value when discounted. A seven-year-old camera that's still selling out in 2026.</p>
-<div class="badge-group">
-<span class="badge">1" Sensor</span>
-<span class="badge badge-blue">4K</span>
-<span class="badge">Vlogging</span>
-<span class="badge">Fast Lens</span>
-</div>
-</a>
-</div>
-
-<!-- ===== COMPARISON TABLE ===== -->
-<h2 class="section-title">📊 Budget Cameras — Quick Comparison</h2>
-<table class="comparison-table">
-<thead>
-<tr>
-<th>Camera</th>
-<th>Price</th>
-<th>Sensor</th>
-<th>Best For</th>
-<th>Key Feature</th>
-<th>Video</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Panasonic ZS99</strong></td>
-<td>$499</td>
-<td>20MP 1/2.3"</td>
-<td>Zoom / Wildlife</td>
-<td>24-720mm (30x)</td>
-<td>4K</td>
-</tr>
-<tr>
-<td><strong>GoPro Hero 13</strong></td>
-<td>$349</td>
-<td>27MP 1/1.9"</td>
-<td>Action / Beach</td>
-<td>Waterproof, HyperSmooth</td>
-<td>5.3K60</td>
-</tr>
-<tr>
-<td><strong>Fujifilm XP130</strong></td>
-<td>~$150</td>
-<td>16.4MP 1/2.3"</td>
-<td>Budget Waterproof</td>
-<td>15m waterproof</td>
-<td>1080p</td>
-</tr>
-<tr>
-<td><strong>Panasonic TS30</strong></td>
-<td>~$100</td>
-<td>16.1MP 1/2.3"</td>
-<td>Cheapest Waterproof</td>
-<td>8m waterproof</td>
-<td>720p</td>
-</tr>
-<tr>
-<td><strong>Kodak FZ55</strong></td>
-<td>~$130</td>
-<td>16.76MP 1/2.3"</td>
-<td>Cheapest Compact</td>
-<td>5x zoom</td>
-<td>1080p</td>
-</tr>
-<tr>
-<td><strong>Canon G7 X III</strong></td>
-<td>~$699*</td>
-<td>20.1MP 1"</td>
-<td>Best Value (on sale)</td>
-<td>f/1.8-2.8 lens</td>
-<td>4K</td>
-</tr>
-</tbody>
-</table>
-<p style="color:#94a3b8; font-size:0.82rem; margin-top:-10px;">*Standard price. Watch for sales — it regularly drops under $500 during holiday events.</p>
-
-<!-- ===== HOW TO CHOOSE ===== -->
-<h2 class="section-title">🤔 How to Choose a Budget Travel Camera</h2>
-<div class="choose-grid">
-<div class="choose-card">
-<h4 style="color:#7dd3fc;">🏖️ Beach &amp; Water</h4>
-<p>You need a waterproof camera that can survive sand, salt, and splashes. Both the Fujifilm XP130 and Panasonic TS30 are built for this — rugged, cheap, and reliable.</p>
-<span class="recommendation">→ Fujifilm XP130 or Panasonic TS30</span>
-</div>
-<div class="choose-card">
-<h4 style="color:#ffa94d;">🔭 Wildlife &amp; Landmarks</h4>
-<p>If you're shooting distant subjects — animals, concerts, architecture — you need reach. The Panasonic ZS99's 30x zoom is the only sub-$500 camera that delivers this range.</p>
-<span class="recommendation">→ Panasonic Lumix ZS99</span>
-</div>
-<div class="choose-card">
-<h4 style="color:#ff8c66;">🏄 Adventure &amp; Sports</h4>
-<p>For action footage — skiing, surfing, biking — you need ruggedness and stabilization. The GoPro Hero 13 is the gold standard, and it's now more affordable than ever.</p>
-<span class="recommendation">→ GoPro Hero 13 Black</span>
-</div>
-<div class="choose-card">
-<h4 style="color:#4ade80;">📸 Everyday Family</h4>
-<p>For casual snapshots and family memories where quality isn't critical, the Kodak FZ55 is simple, light, and cheap. Good enough for the fridge door.</p>
-<span class="recommendation">→ Kodak PixPro FZ55</span>
-</div>
-</div>
-
-<!-- ===== BEST VALUE SECTION ===== -->
-<h2 class="section-title" id="value">⭐ Best Value: Canon G7 X III (When on Sale)</h2>
-<div class="value-box">
-<h3>Canon PowerShot G7 X III</h3>
-<p>If you can find it on sale under $500, this is the <strong>best value compact camera on the market</strong>. The 1" sensor, f/1.8-2.8 lens, and 4K video punch way above its price point. It's a seven-year-old camera that's still selling out in 2026 — and for good reason. The image quality rivals cameras twice the price, and the tilting screen makes it a vlogging favourite.</p>
-<p style="margin-top:12px;"><strong>Watch for Black Friday and holiday sales</strong> — it regularly drops under $500 during major shopping events.</p>
-<div class="tag-row">
-<span>1" Sensor</span>
-<span>f/1.8-2.8</span>
-<span>4K/30</span>
-<span>Built-in ND</span>
-<span>Tilting Screen</span>
-</div>
-</div>
-
-<!-- ===== AUTHOR ===== -->
-<div class="author-box">
-<div class="author-avatar">🎬</div>
-<div class="author-info">
-<h4>Dawid Millennium — Travel Videographer</h4>
-<p>I've tested every camera on this page on real holidays. Budget doesn't mean bad — these are the best value picks I've found after 8 years of travel and dozens of cameras.</p>
-</div>
-</div>
+<h2 class="section-title" id="budget-comparison">Verified budget comparison: specifications and price evidence</h2>
+<p>Checked <time datetime="2027-01-02">January 2, 2027</time>. US dollars; prices are the displayed manufacturer reference or MSRP, before tax, shipping and accessories. A manufacturer page does not confirm third-party stock or a purchase-ready offer. Regional model names, conditions and listings can differ.</p>
+<div role="region" aria-label="Budget camera comparison, scroll horizontally on narrow screens" tabindex="0" style="overflow-x:auto"><table class="comparison-table"><caption>Six travel camera options — official specification sources and US price references</caption><thead><tr><th scope="col">Camera</th><th scope="col">Price evidence / condition</th><th scope="col">Sensor</th><th scope="col">Key capability</th><th scope="col">Video mode</th><th scope="col">Official source</th></tr></thead><tbody>
+<tr><th scope="row">Panasonic Lumix ZS99 / TZ99</th><td>$697.99 listed; New listed; above $500</td><td>1/2.3-inch MOS</td><td>24–720 mm equiv.; 30x zoom</td><td>4K/30p</td><td><a href="https://shop.panasonic.com/products/lumix-zs99-point-and-shoot-pocket-sized-travel-and-lifestyle-camera-30x-zoom" target="_blank" rel="noopener noreferrer">Panasonic US store</a></td></tr>
+<tr><th scope="row">GoPro HERO13 Black</th><td>Confirm quote; New product page; price unverified</td><td>1/1.9-inch CMOS</td><td>10 m rating; HyperSmooth</td><td>5.3K/60p (16:9)</td><td><a href="https://gopro.com/en/us/shop/cameras/buy/hero13black/CHDHX-131-master.html?option-id=HERO13SB-MA&amp;tab=tech-specs" target="_blank" rel="noopener noreferrer">GoPro specifications</a></td></tr>
+<tr><th scope="row">Fujifilm FinePix XP130</th><td>Used quote needed; Manufacturer discontinued; used or old stock</td><td>1/2.3-inch CMOS</td><td>28–140 mm equiv.; original 20 m rating</td><td>1080p</td><td><a href="https://www.fujifilm-x.com/en-us/products/cameras/xp130/" target="_blank" rel="noopener noreferrer">Fujifilm US archive</a></td></tr>
+<tr><th scope="row">Panasonic Lumix DMC-TS30</th><td>Used quote needed; Legacy model; new stock unverified</td><td>1/2.33-inch CCD</td><td>25–100 mm equiv.; original 8 m rating</td><td>720p/30</td><td><a href="https://help.na.panasonic.com/wp-content/uploads/2023/02/DMCTS30_SQT0718_ENG.pdf" target="_blank" rel="noopener noreferrer">Panasonic TS30 manual</a></td></tr>
+<tr><th scope="row">Kodak PIXPRO FZ55</th><td>$159.99 MSRP; Listed US MSRP; stock not confirmed</td><td>1/2.3-inch CMOS</td><td>28–140 mm equiv.; 5x zoom</td><td>1080p/30</td><td><a href="https://kodakpixpro.com/cameras/friendly-zoom/fz55/" target="_blank" rel="noopener noreferrer">Kodak PIXPRO product page</a></td></tr>
+<tr><th scope="row">Canon PowerShot G7 X Mark III</th><td>From $929.99 listed; New starting price; out of stock</td><td>1-inch stacked CMOS</td><td>24–100 mm equiv.; f/1.8–2.8</td><td>4K/30p</td><td><a href="https://www.usa.canon.com/shop/p/powershot-g7-x-mark-iii" target="_blank" rel="noopener noreferrer">Canon US store</a></td></tr>
+</tbody></table></div><p>Further specification checks: <a href="https://help.na.panasonic.com/answers/features-and-specifications-lumix-point-shoot-dc-zs99/" target="_blank" rel="noopener noreferrer">Panasonic ZS99 specifications</a>; <a href="https://dl.fujifilm-x.com/support/manual/xp/finepix_xp130_manual_en.pdf#page=12" target="_blank" rel="noopener noreferrer">XP130 underwater-use conditions</a>; <a href="https://help.na.panasonic.com/wp-content/uploads/2023/02/DMCTS30_SQW0294_ENG.pdf#page=98" target="_blank" rel="noopener noreferrer">TS30 advanced manual, HD recording</a>. Manufacturer limits are not a certification of a used camera's condition.</p>
+<h2 class="section-title">How to choose a cheap travel camera for your trip</h2><div class="choose-grid">
+<div class="choose-card"><h3 style="color:#7dd3fc;">🏖️ Beach &amp; water</h3><p>Confirm a suitable depth rating, inspect seals and follow the exact manual. A used XP130 or TS30 is a conditional option; for dry-land beach shots a phone or compact may suffice.</p><span class="recommendation">→ Water-rated equipment only after condition checks</span></div>
+<div class="choose-card"><h3 style="color:#ffa94d;">🔭 Wildlife &amp; landmarks</h3><p>Choose optical reach if distance is your constraint. The ZS99's 30x zoom is attractive, but its checked price exceeds $500; consider a verified second-hand offer instead.</p><span class="recommendation">→ Panasonic ZS99 if total price fits</span></div>
+<div class="choose-card"><h3 style="color:#ff8c66;">🏄 Adventure &amp; sports</h3><p>Look for stabilization and suitable mounts, then price the whole setup. Ensure waterproof limits apply to the actual configuration, including any accessories.</p><span class="recommendation">→ HERO13 Black if the actual offer fits</span></div>
+<div class="choose-card"><h3 style="color:#4ade80;">📸 Everyday family photos</h3><p>Start with the phone you have. If a dedicated zoom and independent battery are priorities, consider FZ55 daylight stills, with the total price checked first.</p><span class="recommendation">→ Existing phone or FZ55</span></div></div>
+<h2 class="section-title" id="value">Premium reference: Canon G7 X Mark III</h2><div class="value-box"><h3>Canon PowerShot G7 X Mark III</h3><p>Its 1-inch sensor, bright zoom and tilting screen make it worth comparing for low-light stills and casual vlogs. At the checked starting price of $929.99 and out-of-stock status, it is not a verified budget buy. Do not rely on hypothetical sales.</p><p>For any refurbished or used example, verify the lens mechanism, screen hinge, battery door, recording and return policy. Compare total cost against the phone and compact camera alternatives.</p><div class="tag-row"><span>1-inch sensor</span><span>f/1.8–2.8</span><span>4K/30p</span><span>Tilting screen</span></div></div>
+<h2 class="section-title" id="total-cost">Total travel budget and second-hand checklist</h2>
+<div class="takeaway-box"><h3>Calculate the all-in cost before committing</h3><p>Budget minus the camera price, sales tax, shipping, compatible memory and power accessories equals the money left for travel. For example, a hypothetical $159.99 FZ55 at MSRP leaves $40.01 of a $200 cap before taxes and extras; this is arithmetic, not a seller quote.</p><ul><li><strong>New:</strong> check the exact model, seller, listed condition, warranty coverage in your travel country and return period.</li><li><strong>Refurbished:</strong> check who refurbished the unit, what parts were changed, included accessories and written warranty.</li><li><strong>Used:</strong> ask for sample stills and clips, inspect lens and screen, verify charging, controls and recording, and budget for worn batteries. Avoid relying on untested seals underwater.</li><li><strong>Discontinued:</strong> identify accessible batteries, chargers, manuals, service options and replacements before buying. The cheapest listing may carry the most risk.</li></ul></div>
+<h2 class="section-title" id="footage-context">Travel footage and evidence context</h2><p>See the <a href="/VideoCameraHoliday/camera-tests.html">Travel Camera Video Library</a> for the Fortaleza beach-before-sunrise clip (camera model unspecified) and underwater examples whose uploader identifies a DJI Osmo Action 6. These illustrate travel scenes where lighting and water resistance matter, not tests of the six cameras above. No comparative sample for these exact six camera models was identified in that library.</p>
+<h2 class="section-title" id="budget-faq">Frequently asked questions</h2>
+<h3>Which travel camera should I buy on a $200 budget?</h3><p>If you already own a capable phone, start with it. The Kodak PIXPRO FZ55 has a US MSRP of $159.99 on the manufacturer page checked January 2, 2027. Check current retail price, memory card and tax before buying. A discontinued waterproof compact is a used-market choice, not a guaranteed sub-$200 deal.</p>
+<h3>Do I need a waterproof camera for beach holidays?</h3><p>For swimming or underwater capture, only use equipment within its manufacturer limits and current seal condition. Fujifilm lists the discontinued XP130 at up to 20 m for less than 120 minutes under its conditions; Panasonic rates the older TS30 at 8 m for up to 60 minutes. Do not assume an old used camera remains watertight. A dry-land beach photo does not require underwater gear.</p>
+<h3>Is the Canon G7 X Mark III a good camera under $500?</h3><p>Only consider it if an actual offer meets your total budget. Canon USA displayed a starting price of $929.99 and out of stock when reviewed on January 2, 2027. The 1-inch sensor, bright 24–100 mm equivalent zoom and 4K/30p recording may be attractive, but no verified sub-$500 offer is cited.</p>
+<h3>Which affordable travel camera has good optical zoom?</h3><p>The Panasonic Lumix ZS99 offers 30x optical zoom (24–720 mm equivalent), but the manufacturer listed $697.99 on January 2, 2027. Consider it above the budget or when a verified used or refurbished offer fits. The FZ55 offers 5x optical zoom at a much lower listed MSRP.</p>
+<h3>Are cheap cameras good enough for travel video?</h3><p>Match the capture to your needs. The FZ55 records 1080p/30; the HERO13 Black supports 5.3K/60 in 16:9; the ZS99 and G7 X Mark III support 4K/30. These are manufacturer specifications, not comparative footage tests. Consider stabilization, recording audio, battery life, accessories and final cost before buying.</p>
+<div class="author-box"><div class="author-avatar">🎬</div><div class="author-info"><h3>Dawid Millennium — Travel Camera Editorial</h3><p>This guide compares manufacturer-published capabilities and price references, with editorial purchasing considerations. It does not establish hands-on performance, current marketplace stock or measured comparative results. Refer to the <a href="/VideoCameraHoliday/about/#editorial-methodology">editorial methodology</a> for evidence labels.</p></div></div>
 
 <!-- ===== RELATED GUIDES ===== -->
 <h2 class="section-title">📚 More Budget &amp; Value Guides</h2>
 <div class="related-articles">
 <a class="related-card" href="/VideoCameraHoliday/guides/best-waterproof-cameras-beach.html">
-<h4>Best Waterproof Cameras for Beach</h4>
+<h3>Best Waterproof Cameras for Beach</h3>
 <p>Full waterproof guide — budget and premium picks.</p>
 </a>
 <a class="related-card" href="/VideoCameraHoliday/guides/best-compact-cameras-travel-2026.html">
-<h4>Best Compact Cameras for Travel 2026</h4>
+<h3>Best Compact Cameras for Travel 2026</h3>
 <p>All compact picks — including budget options.</p>
 </a>
 <a class="related-card" href="/VideoCameraHoliday/guides/best-holiday-video-cameras-2026.html">
-<h4>Best Holiday Video Cameras 2026</h4>
+<h3>Best Holiday Video Cameras 2026</h3>
 <p>Video-first picks — including GoPro Hero 13.</p>
 </a>
 <a class="related-card" href="/VideoCameraHoliday/guides/best-budget-holiday-camera-under-500.html">
-<h4>Best Budget Holiday Camera Under $500</h4>
+<h3>Best Budget Holiday Camera Under $500</h3>
 <p>Our original budget guide — still relevant!</p>
 </a>
 </div>
@@ -1517,11 +1318,11 @@
 <!-- ===== CTA ===== -->
 <div class="cta-box">
 <h2>🔍 Still not sure?</h2>
-<p>Every budget camera is different. Check out our full guides for detailed reviews and real-world testing.</p>
+<p>Every camera has different tradeoffs. Read the related guides for more buying criteria and documented travel examples.</p>
 <a class="btn" href="/VideoCameraHoliday/guides/">Browse All Guides</a>
 </div>
 
-<p style="text-align:center; color:#7c8b99; font-size:0.85rem; padding-bottom:20px;">Some links are affiliate links. We earn a small commission at no extra cost to you. All picks are based on real testing.</p>
+<p style="text-align:center; color:#7c8b99; font-size:0.85rem; padding-bottom:20px;">Some links may be affiliate links and may earn a commission at no extra cost to readers. This comparison is editorial and manufacturer-sourced, not a hands-on test.</p>
 
 </div><!-- /.guide-container -->
 
